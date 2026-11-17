@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-15T21:03:13Z",
-  "count": 248,
+  "generated_at": "2026-11-17T00:15:16Z",
+  "count": 252,
   "sources": [
     {
       "name": "Summer 2027 Role Index",
       "url": "https://github.com/NyXkim5/summer-2027-role-index",
-      "records": 104
+      "records": 110
     },
     {
       "name": "New Grad Jobs 2027",
@@ -16,17 +16,17 @@
     {
       "name": "ApplyGuy 2027 Internships",
       "url": "https://github.com/ApplyGuy/2027-Internships",
-      "records": 54
+      "records": 55
     },
     {
       "name": "Jobright Product Management New Grad",
       "url": "https://github.com/jobright-ai/2026-Product-Management-New-Grad",
-      "records": 21
+      "records": 23
     },
     {
       "name": "Jobright Business Analyst New Grad",
       "url": "https://github.com/jobright-ai/2026-Business-Analyst-New-Grad",
-      "records": 7
+      "records": 3
     },
     {
       "name": "SearchTern ATS Feed",
@@ -45,17 +45,17 @@
   ],
   "jobs": [
     {
-      "id": "91768d9ea084f1",
+      "id": "07a391673be5fa",
       "company": "Addepar",
-      "role": "Summer 2027 Internship - Product Analyst (Navigator)",
+      "role": "Technical Product Management Intern (ADX) - Summer 2027",
       "location": "New York City, NY",
-      "apply_url": "https://job-boards.greenhouse.io/addepar1/jobs/8910306002",
+      "apply_url": "https://job-boards.greenhouse.io/addepar1/jobs/8910324002",
       "source_name": "ApplyGuy 2027 Internships",
       "source_url": "https://github.com/ApplyGuy/2027-Internships",
       "source_section": "Summer 2027",
       "role_family": "Product",
       "job_type": "Internship",
-      "posted": "2d",
+      "posted": "1d",
       "posted_bucket": "Fresh now",
       "sponsorship": "history",
       "sponsorship_scope": "company-level USCIS history",
@@ -63,49 +63,28 @@
       "h1b_approvals": 37,
       "h1b_window": "FY2022–2023",
       "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
-      "id": "91d57956c87002",
-      "company": "Apex Technology",
-      "role": "People Operations Coordinator",
-      "location": "Los Angeles",
-      "apply_url": "https://zapply.jobs/l/d/ashby-apex-technology-inc-ee11f2da-5d5e-464b-adc3-6e15b7c9942b?s=gh-new-grad-jobs-2027",
+      "id": "ef28da1c773957",
+      "company": "Boeing",
+      "role": "Associate Facilities Project Management Specialist",
+      "location": "USA - Mesa, AZ",
+      "apply_url": "https://zapply.jobs/l/d/workday-boeing-external-careers-JR2026529185?s=gh-new-grad-jobs-2027",
       "source_name": "New Grad Jobs 2027",
       "source_url": "https://github.com/zapplyjobs/New-Grad-Jobs-2027",
       "source_section": "Business & Operations",
-      "role_family": "Business Ops",
+      "role_family": "Program Management",
       "job_type": "Entry Level",
-      "posted": "1d",
+      "posted": "43m",
       "posted_bucket": "Fresh now",
-      "sponsorship": "not-stated",
-      "sponsorship_scope": "not provided",
-      "sponsorship_evidence": "No sponsorship signal is provided by this source. Verify the employer posting before applying.",
-      "h1b_approvals": null,
+      "sponsorship": "source-signal",
+      "sponsorship_scope": "company-level source signal",
+      "sponsorship_evidence": "The source marks another current listing from this company with a Sponsor signal. This is company-level evidence only, not proof for this role; verify the employer posting.",
+      "h1b_approvals": 28,
       "h1b_window": "FY2022–2023",
       "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
-    },
-    {
-      "id": "3ed52853a37d1a",
-      "company": "Campingworld",
-      "role": "New Product Development Product Management Intern",
-      "location": "Lincolnshire, IL",
-      "apply_url": "https://campingworld.wd5.myworkdayjobs.com/jobs/job/Lincolnshire-IL/New-Product-Development-Product-Management-Intern_26_09086",
-      "source_name": "ApplyGuy 2027 Internships",
-      "source_url": "https://github.com/ApplyGuy/2027-Internships",
-      "source_section": "Not specified",
-      "role_family": "Product",
-      "job_type": "Internship",
-      "posted": "2d",
-      "posted_bucket": "Fresh now",
-      "sponsorship": "not-stated",
-      "sponsorship_scope": "source does not state a refusal",
-      "sponsorship_evidence": "ApplyGuy reports this listing as open and links to the employer posting, but does not provide a role-specific sponsorship decision. Verify the employer posting before applying.",
-      "h1b_approvals": null,
-      "h1b_window": "FY2022–2023",
-      "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "094c079ab0e94d",
@@ -118,57 +97,15 @@
       "source_section": "Data, AI & Research",
       "role_family": "Business Ops",
       "job_type": "Internship",
-      "posted": "2d",
-      "posted_bucket": "Fresh now",
-      "sponsorship": "source-signal",
-      "sponsorship_scope": "company-level source signal",
-      "sponsorship_evidence": "The source marks another current listing from this company with a Sponsor signal. This is company-level evidence only, not proof for this role; verify the employer posting.",
-      "h1b_approvals": null,
-      "h1b_window": "FY2022–2023",
-      "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
-    },
-    {
-      "id": "c77056b4fbb6c8",
-      "company": "Cisco",
-      "role": "Business Analyst I (Intern) United States",
-      "location": "San Jose, California",
-      "apply_url": "https://zapply.jobs/l/d/phenom-cisco-2024552?s=gh-new-grad-jobs-2027",
-      "source_name": "New Grad Jobs 2027",
-      "source_url": "https://github.com/zapplyjobs/New-Grad-Jobs-2027",
-      "source_section": "Data, AI & Research",
-      "role_family": "Business Ops",
-      "job_type": "Internship",
-      "posted": "2d",
-      "posted_bucket": "Fresh now",
-      "sponsorship": "source-signal",
-      "sponsorship_scope": "company-level source signal",
-      "sponsorship_evidence": "The source marks another current listing from this company with a Sponsor signal. This is company-level evidence only, not proof for this role; verify the employer posting.",
-      "h1b_approvals": null,
-      "h1b_window": "FY2022–2023",
-      "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
-    },
-    {
-      "id": "10a8fec970a173",
-      "company": "Copart",
-      "role": "Associate Product Manager",
-      "location": "Dallas, TX - Headquarters",
-      "apply_url": "https://zapply.jobs/l/d/workday-copart-copart-JR112795?s=gh-new-grad-jobs-2027",
-      "source_name": "New Grad Jobs 2027",
-      "source_url": "https://github.com/zapplyjobs/New-Grad-Jobs-2027",
-      "source_section": "Software Engineering",
-      "role_family": "Product",
-      "job_type": "Entry Level",
       "posted": "3d",
       "posted_bucket": "Fresh now",
       "sponsorship": "source-signal",
       "sponsorship_scope": "company-level source signal",
       "sponsorship_evidence": "The source marks another current listing from this company with a Sponsor signal. This is company-level evidence only, not proof for this role; verify the employer posting.",
-      "h1b_approvals": 83,
+      "h1b_approvals": null,
       "h1b_window": "FY2022–2023",
       "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "2080ecfd240de7",
@@ -181,7 +118,7 @@
       "source_section": "Software Engineering",
       "role_family": "Product",
       "job_type": "Entry Level",
-      "posted": "2d",
+      "posted": "3d",
       "posted_bucket": "Fresh now",
       "sponsorship": "history",
       "sponsorship_scope": "company-level USCIS history",
@@ -189,7 +126,7 @@
       "h1b_approvals": 15,
       "h1b_window": "FY2022–2023",
       "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "29badfa9ec011d",
@@ -202,7 +139,7 @@
       "source_section": "Software Engineering",
       "role_family": "Product",
       "job_type": "Internship",
-      "posted": "2d",
+      "posted": "3d",
       "posted_bucket": "Fresh now",
       "sponsorship": "source-signal",
       "sponsorship_scope": "company-level source signal",
@@ -210,7 +147,7 @@
       "h1b_approvals": 60,
       "h1b_window": "FY2022–2023",
       "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "6a58fdf6b36efa",
@@ -223,7 +160,7 @@
       "source_section": "Summer 2027",
       "role_family": "Product",
       "job_type": "Internship",
-      "posted": "Today",
+      "posted": "2d",
       "posted_bucket": "Fresh now",
       "sponsorship": "not-stated",
       "sponsorship_scope": "source does not state a refusal",
@@ -231,28 +168,28 @@
       "h1b_approvals": null,
       "h1b_window": "FY2022–2023",
       "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
-      "id": "290f0993bdd02b",
-      "company": "Microsoft",
-      "role": "Product Manager: Internship Opportunities",
-      "location": "Redmond, Washington, United States",
-      "apply_url": "https://zapply.jobs/l/d/microsoft-200046365?s=gh-new-grad-jobs-2027",
+      "id": "e45f73fccc52f2",
+      "company": "Member Solutions",
+      "role": "Business Analyst I, Client Success",
+      "location": "Centennial, Colorado",
+      "apply_url": "https://zapply.jobs/l/d/workday-talentmanagementsolution-jonassoftwareus-R55272?s=gh-new-grad-jobs-2027",
       "source_name": "New Grad Jobs 2027",
       "source_url": "https://github.com/zapplyjobs/New-Grad-Jobs-2027",
-      "source_section": "Software Engineering",
-      "role_family": "Product",
-      "job_type": "Internship",
-      "posted": "3d",
+      "source_section": "Data, AI & Research",
+      "role_family": "Business Ops",
+      "job_type": "Entry Level",
+      "posted": "1h",
       "posted_bucket": "Fresh now",
-      "sponsorship": "source-signal",
-      "sponsorship_scope": "company-level source signal",
-      "sponsorship_evidence": "The source marks another current listing from this company with a Sponsor signal. This is company-level evidence only, not proof for this role; verify the employer posting.",
-      "h1b_approvals": 9275,
+      "sponsorship": "not-stated",
+      "sponsorship_scope": "not provided",
+      "sponsorship_evidence": "No sponsorship signal is provided by this source. Verify the employer posting before applying.",
+      "h1b_approvals": null,
       "h1b_window": "FY2022–2023",
       "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "eaf976752d5d31",
@@ -265,7 +202,7 @@
       "source_section": "Software Engineering",
       "role_family": "Product",
       "job_type": "Entry Level",
-      "posted": "2d",
+      "posted": "3d",
       "posted_bucket": "Fresh now",
       "sponsorship": "history",
       "sponsorship_scope": "company-level USCIS history",
@@ -273,28 +210,7 @@
       "h1b_approvals": 646,
       "h1b_window": "FY2022–2023",
       "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
-    },
-    {
-      "id": "1bae56f185b60d",
-      "company": "Philips",
-      "role": "Intern – Upstream Product Management (MBA / PhD) – Bedford, MA – Summer 2027",
-      "location": "Bedford, Massachusetts, United...",
-      "apply_url": "https://zapply.jobs/l/d/workday-philips-jobs-and-careers-593145?s=gh-new-grad-jobs-2027",
-      "source_name": "New Grad Jobs 2027",
-      "source_url": "https://github.com/zapplyjobs/New-Grad-Jobs-2027",
-      "source_section": "Other Jobs",
-      "role_family": "Product",
-      "job_type": "Internship",
-      "posted": "1h",
-      "posted_bucket": "Fresh now",
-      "sponsorship": "not-stated",
-      "sponsorship_scope": "not provided",
-      "sponsorship_evidence": "No sponsorship signal is provided by this source. Verify the employer posting before applying.",
-      "h1b_approvals": null,
-      "h1b_window": "FY2022–2023",
-      "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "d14efb2443eb72",
@@ -307,7 +223,7 @@
       "source_section": "Summer 2027",
       "role_family": "Product",
       "job_type": "Internship",
-      "posted": "1d",
+      "posted": "3d",
       "posted_bucket": "Fresh now",
       "sponsorship": "not-stated",
       "sponsorship_scope": "source does not state a refusal",
@@ -315,62 +231,41 @@
       "h1b_approvals": null,
       "h1b_window": "FY2022–2023",
       "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
-      "id": "2cc1bb2d215234",
-      "company": "UPS",
-      "role": "Operations Coordinator M-F 9am-5pm",
-      "location": "DORAL, Florida",
-      "apply_url": "https://zapply.jobs/l/d/phenom-ups-R26040718?s=gh-new-grad-jobs-2027",
+      "id": "477a5b2c94cc19",
+      "company": "ServiceNow",
+      "role": "Inbound Product Manager (Masters Summer 2027)",
+      "location": "San Diego, CALIFORNIA",
+      "apply_url": "https://zapply.jobs/l/d/sr-ServiceNow-744000161885234?s=gh-new-grad-jobs-2027",
       "source_name": "New Grad Jobs 2027",
       "source_url": "https://github.com/zapplyjobs/New-Grad-Jobs-2027",
-      "source_section": "Business & Operations",
-      "role_family": "Business Ops",
-      "job_type": "Entry Level",
-      "posted": "20h",
-      "posted_bucket": "Fresh now",
-      "sponsorship": "source-signal",
-      "sponsorship_scope": "company-level source signal",
-      "sponsorship_evidence": "The source marks another current listing from this company with a Sponsor signal. This is company-level evidence only, not proof for this role; verify the employer posting.",
-      "h1b_approvals": null,
-      "h1b_window": "FY2022–2023",
-      "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
-    },
-    {
-      "id": "21b1b12c1bbb04",
-      "company": "Wattswater",
-      "role": "Product Management Co-op, Jan-June 2027",
-      "location": "Menomonee Falls, WI",
-      "apply_url": "https://wattswater.wd5.myworkdayjobs.com/external/job/Menomonee-Falls-WI/Product-Management-Co-op--Jan-June-2027_10017702-1",
-      "source_name": "ApplyGuy 2027 Internships",
-      "source_url": "https://github.com/ApplyGuy/2027-Internships",
-      "source_section": "2027",
+      "source_section": "Software Engineering",
       "role_family": "Product",
-      "job_type": "Internship",
-      "posted": "2d",
+      "job_type": "New Grad",
+      "posted": "5h",
       "posted_bucket": "Fresh now",
-      "sponsorship": "not-stated",
-      "sponsorship_scope": "source does not state a refusal",
-      "sponsorship_evidence": "ApplyGuy reports this listing as open and links to the employer posting, but does not provide a role-specific sponsorship decision. Verify the employer posting before applying.",
-      "h1b_approvals": null,
+      "sponsorship": "source-signal",
+      "sponsorship_scope": "company-level source signal",
+      "sponsorship_evidence": "The source marks another current listing from this company with a Sponsor signal. This is company-level evidence only, not proof for this role; verify the employer posting.",
+      "h1b_approvals": 849,
       "h1b_window": "FY2022–2023",
       "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
-      "id": "1b64ea1dc8e416",
+      "id": "ac52af8d4d185f",
       "company": "Wells Fargo",
-      "role": "Branch Operations Coordinator Ashland OR",
-      "location": "ASHLAND, OR",
-      "apply_url": "https://zapply.jobs/l/d/workday-wf-wellsfargojobs-R-587330?s=gh-new-grad-jobs-2027",
+      "role": "Branch Operations Coordinator 84th & L",
+      "location": "RALSTON, NE",
+      "apply_url": "https://zapply.jobs/l/d/workday-wf-wellsfargojobs-R-587104?s=gh-new-grad-jobs-2027",
       "source_name": "New Grad Jobs 2027",
       "source_url": "https://github.com/zapplyjobs/New-Grad-Jobs-2027",
       "source_section": "Business & Operations",
       "role_family": "Business Ops",
       "job_type": "Entry Level",
-      "posted": "2d",
+      "posted": "52m",
       "posted_bucket": "Fresh now",
       "sponsorship": "source-signal",
       "sponsorship_scope": "company-level source signal",
@@ -378,7 +273,70 @@
       "h1b_approvals": null,
       "h1b_window": "FY2022–2023",
       "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
+    },
+    {
+      "id": "8d3ddd21e0b875",
+      "company": "Wells Fargo",
+      "role": "Branch Operations Coordinator Fashion Square",
+      "location": "CHARLOTTESVILLE, VA",
+      "apply_url": "https://zapply.jobs/l/d/workday-wf-wellsfargojobs-R-585961?s=gh-new-grad-jobs-2027",
+      "source_name": "New Grad Jobs 2027",
+      "source_url": "https://github.com/zapplyjobs/New-Grad-Jobs-2027",
+      "source_section": "Business & Operations",
+      "role_family": "Business Ops",
+      "job_type": "Entry Level",
+      "posted": "12m",
+      "posted_bucket": "Fresh now",
+      "sponsorship": "source-signal",
+      "sponsorship_scope": "company-level source signal",
+      "sponsorship_evidence": "The source marks another current listing from this company with a Sponsor signal. This is company-level evidence only, not proof for this role; verify the employer posting.",
+      "h1b_approvals": null,
+      "h1b_window": "FY2022–2023",
+      "status": "open",
+      "verified_at": "2026-11-17T00:15:16Z"
+    },
+    {
+      "id": "abbc12ed76e936",
+      "company": "Wells Fargo",
+      "role": "Branch Operations Coordinator Ken Caryl",
+      "location": "LITTLETON, CO",
+      "apply_url": "https://zapply.jobs/l/d/workday-wf-wellsfargojobs-R-586775?s=gh-new-grad-jobs-2027",
+      "source_name": "New Grad Jobs 2027",
+      "source_url": "https://github.com/zapplyjobs/New-Grad-Jobs-2027",
+      "source_section": "Business & Operations",
+      "role_family": "Business Ops",
+      "job_type": "Entry Level",
+      "posted": "52m",
+      "posted_bucket": "Fresh now",
+      "sponsorship": "source-signal",
+      "sponsorship_scope": "company-level source signal",
+      "sponsorship_evidence": "The source marks another current listing from this company with a Sponsor signal. This is company-level evidence only, not proof for this role; verify the employer posting.",
+      "h1b_approvals": null,
+      "h1b_window": "FY2022–2023",
+      "status": "open",
+      "verified_at": "2026-11-17T00:15:16Z"
+    },
+    {
+      "id": "ccfee4c9eacf31",
+      "company": "Zoetis",
+      "role": "Commercial Operations Business Analyst Intern",
+      "location": "Parsippany",
+      "apply_url": "https://zapply.jobs/l/d/workday-zoetis-zoetis-JR00022060?s=gh-new-grad-jobs-2027",
+      "source_name": "New Grad Jobs 2027",
+      "source_url": "https://github.com/zapplyjobs/New-Grad-Jobs-2027",
+      "source_section": "Data, AI & Research",
+      "role_family": "Business Ops",
+      "job_type": "Internship",
+      "posted": "2h",
+      "posted_bucket": "Fresh now",
+      "sponsorship": "source-signal",
+      "sponsorship_scope": "company-level source signal",
+      "sponsorship_evidence": "The source marks another current listing from this company with a Sponsor signal. This is company-level evidence only, not proof for this role; verify the employer posting.",
+      "h1b_approvals": 100,
+      "h1b_window": "FY2022–2023",
+      "status": "open",
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "79ec2e8f5fe10e",
@@ -391,7 +349,7 @@
       "source_section": "Winter 2027",
       "role_family": "Product",
       "job_type": "Internship",
-      "posted": "23d",
+      "posted": "25d",
       "posted_bucket": "Open roles",
       "sponsorship": "not-stated",
       "sponsorship_scope": "source does not state a refusal",
@@ -399,7 +357,7 @@
       "h1b_approvals": null,
       "h1b_window": "FY2022–2023",
       "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "46957518674f98",
@@ -420,7 +378,28 @@
       "h1b_approvals": 69,
       "h1b_window": "FY2022–2023",
       "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
+    },
+    {
+      "id": "91768d9ea084f1",
+      "company": "Addepar",
+      "role": "Summer 2027 Internship - Product Analyst (Navigator)",
+      "location": "New York City, NY",
+      "apply_url": "https://job-boards.greenhouse.io/addepar1/jobs/8910306002",
+      "source_name": "ApplyGuy 2027 Internships",
+      "source_url": "https://github.com/ApplyGuy/2027-Internships",
+      "source_section": "Summer 2027",
+      "role_family": "Product",
+      "job_type": "Internship",
+      "posted": "4d",
+      "posted_bucket": "Open roles",
+      "sponsorship": "history",
+      "sponsorship_scope": "company-level USCIS history",
+      "sponsorship_evidence": "USCIS history shows 37 approved H-1B petitions for a confidently matched employer in FY2022–2023. This is company history, not a promise for this role; no explicit refusal appears in the source listing.",
+      "h1b_approvals": 37,
+      "h1b_window": "FY2022–2023",
+      "status": "open",
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "9c292c83db0f28",
@@ -441,7 +420,7 @@
       "h1b_approvals": 1026,
       "h1b_window": "FY2022–2023",
       "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "0776e921295bd1",
@@ -454,7 +433,7 @@
       "source_section": "Not specified",
       "role_family": "Product",
       "job_type": "Internship",
-      "posted": "25d",
+      "posted": "27d",
       "posted_bucket": "Open roles",
       "sponsorship": "not-stated",
       "sponsorship_scope": "source does not state a refusal",
@@ -462,7 +441,7 @@
       "h1b_approvals": null,
       "h1b_window": "FY2022–2023",
       "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "c9c310da717317",
@@ -483,7 +462,7 @@
       "h1b_approvals": 2,
       "h1b_window": "FY2022–2023",
       "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "4e8b46e702f44a",
@@ -504,7 +483,7 @@
       "h1b_approvals": 23139,
       "h1b_window": "FY2022–2023",
       "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "2a1e18390af932",
@@ -525,7 +504,7 @@
       "h1b_approvals": 23139,
       "h1b_window": "FY2022–2023",
       "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "fe955b81492b8e",
@@ -546,7 +525,7 @@
       "h1b_approvals": null,
       "h1b_window": "FY2022–2023",
       "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "02a844dfda16b7",
@@ -567,7 +546,7 @@
       "h1b_approvals": 133,
       "h1b_window": "FY2022–2023",
       "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "80ea3aa99a8475",
@@ -580,7 +559,7 @@
       "source_section": "Summer 2027",
       "role_family": "Product",
       "job_type": "Internship",
-      "posted": "27d",
+      "posted": "29d",
       "posted_bucket": "Open roles",
       "sponsorship": "not-stated",
       "sponsorship_scope": "source does not state a refusal",
@@ -588,7 +567,7 @@
       "h1b_approvals": null,
       "h1b_window": "FY2022–2023",
       "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "84792f0ab0ceb6",
@@ -609,7 +588,7 @@
       "h1b_approvals": null,
       "h1b_window": "FY2022–2023",
       "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "7509c081612f7e",
@@ -630,7 +609,7 @@
       "h1b_approvals": null,
       "h1b_window": "FY2022–2023",
       "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "4d3e4076f7e9d5",
@@ -651,7 +630,28 @@
       "h1b_approvals": null,
       "h1b_window": "FY2022–2023",
       "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
+    },
+    {
+      "id": "fa3961cbba6f49",
+      "company": "Anduril",
+      "role": "2027 Early Career Test & Evaluation Operations Analyst",
+      "location": "Costa Mesa, California, United States",
+      "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/5296757007?gh_jid=5296757007",
+      "source_name": "Summer 2027 Role Index",
+      "source_url": "https://github.com/NyXkim5/summer-2027-role-index",
+      "source_section": "Business, strategy & operations new grad, associate and analyst reqs",
+      "role_family": "Business Ops",
+      "job_type": "New Grad",
+      "posted": "16 Nov",
+      "posted_bucket": "Open roles",
+      "sponsorship": "not-stated",
+      "sponsorship_scope": "source does not state a refusal",
+      "sponsorship_evidence": "The source does not state that sponsorship is unavailable. Keep under the default eligibility rule, then verify the employer posting before applying.",
+      "h1b_approvals": null,
+      "h1b_window": "FY2022–2023",
+      "status": "open",
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "651a0b98a5a89b",
@@ -672,7 +672,7 @@
       "h1b_approvals": null,
       "h1b_window": "FY2022–2023",
       "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "7f026353cb8542",
@@ -693,7 +693,7 @@
       "h1b_approvals": null,
       "h1b_window": "FY2022–2023",
       "status": "closed",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "0857c413c65b8e",
@@ -714,7 +714,7 @@
       "h1b_approvals": null,
       "h1b_window": "FY2022–2023",
       "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "c0c832deebdb55",
@@ -735,7 +735,7 @@
       "h1b_approvals": null,
       "h1b_window": "FY2022–2023",
       "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "1bca5ebdbafede",
@@ -748,7 +748,7 @@
       "source_section": "Summer 2027",
       "role_family": "Product",
       "job_type": "Internship",
-      "posted": "4d",
+      "posted": "6d",
       "posted_bucket": "Open roles",
       "sponsorship": "not-stated",
       "sponsorship_scope": "source does not state a refusal",
@@ -756,7 +756,7 @@
       "h1b_approvals": null,
       "h1b_window": "FY2022–2023",
       "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "c5beefc8ab4c27",
@@ -777,7 +777,7 @@
       "h1b_approvals": null,
       "h1b_window": "FY2022–2023",
       "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "4b3d6247fd9914",
@@ -798,7 +798,7 @@
       "h1b_approvals": 44,
       "h1b_window": "FY2022–2023",
       "status": "closed",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "003dafbd488f5f",
@@ -819,7 +819,7 @@
       "h1b_approvals": 650,
       "h1b_window": "FY2022–2023",
       "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "339c378aa7b4c0",
@@ -840,7 +840,7 @@
       "h1b_approvals": 650,
       "h1b_window": "FY2022–2023",
       "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "252778eba64c86",
@@ -861,7 +861,7 @@
       "h1b_approvals": 650,
       "h1b_window": "FY2022–2023",
       "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "c218ace476e3ad",
@@ -882,7 +882,7 @@
       "h1b_approvals": null,
       "h1b_window": "FY2022–2023",
       "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "6032ff50cd42f2",
@@ -895,7 +895,7 @@
       "source_section": "Not specified",
       "role_family": "Product",
       "job_type": "Internship",
-      "posted": "18d",
+      "posted": "20d",
       "posted_bucket": "Open roles",
       "sponsorship": "not-stated",
       "sponsorship_scope": "source does not state a refusal",
@@ -903,7 +903,7 @@
       "h1b_approvals": null,
       "h1b_window": "FY2022–2023",
       "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "5f243eac5f5371",
@@ -924,7 +924,7 @@
       "h1b_approvals": null,
       "h1b_window": "FY2022–2023",
       "status": "closed",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "f88abcb7b97fdf",
@@ -945,7 +945,7 @@
       "h1b_approvals": null,
       "h1b_window": "FY2022–2023",
       "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "ce44723f84a608",
@@ -966,7 +966,7 @@
       "h1b_approvals": null,
       "h1b_window": "FY2022–2023",
       "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "ab8884945eca4b",
@@ -987,7 +987,7 @@
       "h1b_approvals": null,
       "h1b_window": "FY2022–2023",
       "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "b9d0b1e92c05f2",
@@ -1008,28 +1008,7 @@
       "h1b_approvals": null,
       "h1b_window": "FY2022–2023",
       "status": "closed",
-      "verified_at": "2026-11-15T21:03:13Z"
-    },
-    {
-      "id": "695fbe8ba339a9",
-      "company": "Autoliv",
-      "role": "Business Analyst / PMO Intern",
-      "location": "Auburn Hills, MI",
-      "apply_url": "https://www.linkedin.com/jobs/view/business-analyst-pmo-intern-at-autoliv-4427487995",
-      "source_name": "Summer 2027 Role Index",
-      "source_url": "https://github.com/NyXkim5/summer-2027-role-index",
-      "source_section": "Deep sweep auto-added, unvetted, wider net than the trackers",
-      "role_family": "Business Ops",
-      "job_type": "Internship",
-      "posted": "14 Nov",
-      "posted_bucket": "Open roles",
-      "sponsorship": "not-stated",
-      "sponsorship_scope": "source does not state a refusal",
-      "sponsorship_evidence": "The source does not state that sponsorship is unavailable. Keep under the default eligibility rule, then verify the employer posting before applying.",
-      "h1b_approvals": null,
-      "h1b_window": "FY2022–2023",
-      "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "3989b2a924d2f5",
@@ -1042,7 +1021,7 @@
       "source_section": "Not specified",
       "role_family": "Product",
       "job_type": "Internship",
-      "posted": "6d",
+      "posted": "8d",
       "posted_bucket": "Open roles",
       "sponsorship": "not-stated",
       "sponsorship_scope": "source does not state a refusal",
@@ -1050,7 +1029,7 @@
       "h1b_approvals": null,
       "h1b_window": "FY2022–2023",
       "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "683373fd0889e4",
@@ -1063,7 +1042,7 @@
       "source_section": "Data, AI & Research",
       "role_family": "Business Ops",
       "job_type": "Internship",
-      "posted": "4d",
+      "posted": "6d",
       "posted_bucket": "Open roles",
       "sponsorship": "not-stated",
       "sponsorship_scope": "not provided",
@@ -1071,7 +1050,7 @@
       "h1b_approvals": null,
       "h1b_window": "FY2022–2023",
       "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "2cea09e75c8b9c",
@@ -1092,7 +1071,7 @@
       "h1b_approvals": null,
       "h1b_window": "FY2022–2023",
       "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "583e776e3cbf1c",
@@ -1113,7 +1092,7 @@
       "h1b_approvals": null,
       "h1b_window": "FY2022–2023",
       "status": "closed",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "ea0045bd400590",
@@ -1134,7 +1113,7 @@
       "h1b_approvals": null,
       "h1b_window": "FY2022–2023",
       "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "9de84eb04959d6",
@@ -1155,7 +1134,7 @@
       "h1b_approvals": null,
       "h1b_window": "FY2022–2023",
       "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "b6b052402309f9",
@@ -1176,7 +1155,7 @@
       "h1b_approvals": null,
       "h1b_window": "FY2022–2023",
       "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "fd2a82ac21f058",
@@ -1189,7 +1168,7 @@
       "source_section": "Recent product new-grad roles",
       "role_family": "Product",
       "job_type": "New Grad",
-      "posted": "Nov 11",
+      "posted": "Nov 16",
       "posted_bucket": "Open roles",
       "sponsorship": "not-stated",
       "sponsorship_scope": "source does not state a refusal",
@@ -1197,7 +1176,7 @@
       "h1b_approvals": null,
       "h1b_window": "FY2022–2023",
       "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "19b2c918946f5f",
@@ -1218,7 +1197,7 @@
       "h1b_approvals": null,
       "h1b_window": "FY2022–2023",
       "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "e56260e0caf342",
@@ -1239,7 +1218,7 @@
       "h1b_approvals": null,
       "h1b_window": "FY2022–2023",
       "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "b0fdd7c8ae1e94",
@@ -1260,7 +1239,7 @@
       "h1b_approvals": 28,
       "h1b_window": "FY2022–2023",
       "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "5a7156ebc97cb7",
@@ -1281,7 +1260,7 @@
       "h1b_approvals": null,
       "h1b_window": "FY2022–2023",
       "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "af420df9926f2a",
@@ -1302,7 +1281,7 @@
       "h1b_approvals": 170,
       "h1b_window": "FY2022–2023",
       "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "2a952b7b6a1b31",
@@ -1323,7 +1302,28 @@
       "h1b_approvals": null,
       "h1b_window": "FY2022–2023",
       "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
+    },
+    {
+      "id": "3ed52853a37d1a",
+      "company": "Campingworld",
+      "role": "New Product Development Product Management Intern",
+      "location": "Lincolnshire, IL",
+      "apply_url": "https://campingworld.wd5.myworkdayjobs.com/jobs/job/Lincolnshire-IL/New-Product-Development-Product-Management-Intern_26_09086",
+      "source_name": "ApplyGuy 2027 Internships",
+      "source_url": "https://github.com/ApplyGuy/2027-Internships",
+      "source_section": "Not specified",
+      "role_family": "Product",
+      "job_type": "Internship",
+      "posted": "4d",
+      "posted_bucket": "Open roles",
+      "sponsorship": "not-stated",
+      "sponsorship_scope": "source does not state a refusal",
+      "sponsorship_evidence": "ApplyGuy reports this listing as open and links to the employer posting, but does not provide a role-specific sponsorship decision. Verify the employer posting before applying.",
+      "h1b_approvals": null,
+      "h1b_window": "FY2022–2023",
+      "status": "open",
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "c7c4c61148174c",
@@ -1344,7 +1344,7 @@
       "h1b_approvals": null,
       "h1b_window": "FY2022–2023",
       "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "a18c5735c1c3c1",
@@ -1365,7 +1365,28 @@
       "h1b_approvals": null,
       "h1b_window": "FY2022–2023",
       "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
+    },
+    {
+      "id": "31f48f8250352c",
+      "company": "CareSource",
+      "role": "2027 Summer Internship Program - Clinical Operations Business Analyst",
+      "location": "United States",
+      "apply_url": "https://www.linkedin.com/jobs/view/2027-summer-internship-program-clinical-operations-business-analyst-at-caresource-4489599676",
+      "source_name": "Summer 2027 Role Index",
+      "source_url": "https://github.com/NyXkim5/summer-2027-role-index",
+      "source_section": "Deep sweep auto-added, unvetted, wider net than the trackers",
+      "role_family": "Business Ops",
+      "job_type": "Internship",
+      "posted": "13 Nov",
+      "posted_bucket": "Open roles",
+      "sponsorship": "not-stated",
+      "sponsorship_scope": "source does not state a refusal",
+      "sponsorship_evidence": "The source does not state that sponsorship is unavailable. Keep under the default eligibility rule, then verify the employer posting before applying.",
+      "h1b_approvals": null,
+      "h1b_window": "FY2022–2023",
+      "status": "open",
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "eb67e4d8a39d7a",
@@ -1386,7 +1407,7 @@
       "h1b_approvals": null,
       "h1b_window": "FY2022–2023",
       "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "2e620d876007dc",
@@ -1407,7 +1428,7 @@
       "h1b_approvals": null,
       "h1b_window": "FY2022–2023",
       "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "d356aa33b8d860",
@@ -1428,7 +1449,7 @@
       "h1b_approvals": null,
       "h1b_window": "FY2022–2023",
       "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "8abaf7711893f1",
@@ -1449,7 +1470,28 @@
       "h1b_approvals": null,
       "h1b_window": "FY2022–2023",
       "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
+    },
+    {
+      "id": "c77056b4fbb6c8",
+      "company": "Cisco",
+      "role": "Business Analyst I (Intern) United States",
+      "location": "San Jose, California",
+      "apply_url": "https://zapply.jobs/l/d/phenom-cisco-2024552?s=gh-new-grad-jobs-2027",
+      "source_name": "New Grad Jobs 2027",
+      "source_url": "https://github.com/zapplyjobs/New-Grad-Jobs-2027",
+      "source_section": "Data, AI & Research",
+      "role_family": "Business Ops",
+      "job_type": "Internship",
+      "posted": "4d",
+      "posted_bucket": "Open roles",
+      "sponsorship": "source-signal",
+      "sponsorship_scope": "company-level source signal",
+      "sponsorship_evidence": "The source marks another current listing from this company with a Sponsor signal. This is company-level evidence only, not proof for this role; verify the employer posting.",
+      "h1b_approvals": null,
+      "h1b_window": "FY2022–2023",
+      "status": "open",
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "1a5b7d42374f1b",
@@ -1470,7 +1512,7 @@
       "h1b_approvals": null,
       "h1b_window": "FY2022–2023",
       "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "8675ab19a2b47c",
@@ -1491,7 +1533,7 @@
       "h1b_approvals": 112,
       "h1b_window": "FY2022–2023",
       "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "fb60ba506803b4",
@@ -1512,7 +1554,7 @@
       "h1b_approvals": 112,
       "h1b_window": "FY2022–2023",
       "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "ddf45ebed20a35",
@@ -1533,7 +1575,7 @@
       "h1b_approvals": 112,
       "h1b_window": "FY2022–2023",
       "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "0211be6e025073",
@@ -1554,7 +1596,7 @@
       "h1b_approvals": 291,
       "h1b_window": "FY2022–2023",
       "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "2dfe3edd19f2b8",
@@ -1575,7 +1617,7 @@
       "h1b_approvals": 291,
       "h1b_window": "FY2022–2023",
       "status": "closed",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "31e63192aceadf",
@@ -1596,7 +1638,7 @@
       "h1b_approvals": null,
       "h1b_window": "FY2022–2023",
       "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "b371e9865c4769",
@@ -1617,7 +1659,28 @@
       "h1b_approvals": null,
       "h1b_window": "FY2022–2023",
       "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
+    },
+    {
+      "id": "10a8fec970a173",
+      "company": "Copart",
+      "role": "Associate Product Manager",
+      "location": "Dallas, TX - Headquarters",
+      "apply_url": "https://zapply.jobs/l/d/workday-copart-copart-JR112795?s=gh-new-grad-jobs-2027",
+      "source_name": "New Grad Jobs 2027",
+      "source_url": "https://github.com/zapplyjobs/New-Grad-Jobs-2027",
+      "source_section": "Software Engineering",
+      "role_family": "Product",
+      "job_type": "Entry Level",
+      "posted": "4d",
+      "posted_bucket": "Open roles",
+      "sponsorship": "source-signal",
+      "sponsorship_scope": "company-level source signal",
+      "sponsorship_evidence": "The source marks another current listing from this company with a Sponsor signal. This is company-level evidence only, not proof for this role; verify the employer posting.",
+      "h1b_approvals": 83,
+      "h1b_window": "FY2022–2023",
+      "status": "open",
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "a7eccdc081f49f",
@@ -1630,7 +1693,7 @@
       "source_section": "Recent product new-grad roles",
       "role_family": "Product",
       "job_type": "New Grad",
-      "posted": "Nov 10",
+      "posted": "Nov 16",
       "posted_bucket": "Open roles",
       "sponsorship": "history",
       "sponsorship_scope": "company-level USCIS history",
@@ -1638,7 +1701,7 @@
       "h1b_approvals": 308,
       "h1b_window": "FY2022–2023",
       "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "b4a71aca6aadc2",
@@ -1659,7 +1722,7 @@
       "h1b_approvals": 62,
       "h1b_window": "FY2022–2023",
       "status": "closed",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "f34fad39c011ab",
@@ -1680,7 +1743,7 @@
       "h1b_approvals": 62,
       "h1b_window": "FY2022–2023",
       "status": "closed",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "7c7f61dff40336",
@@ -1701,7 +1764,7 @@
       "h1b_approvals": null,
       "h1b_window": "FY2022–2023",
       "status": "closed",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "af38415c9d45fd",
@@ -1714,7 +1777,7 @@
       "source_section": "Not specified",
       "role_family": "Product",
       "job_type": "Internship",
-      "posted": "20d",
+      "posted": "22d",
       "posted_bucket": "Open roles",
       "sponsorship": "history",
       "sponsorship_scope": "company-level USCIS history",
@@ -1722,7 +1785,7 @@
       "h1b_approvals": 86,
       "h1b_window": "FY2022–2023",
       "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "dbe0cb6cb36b6f",
@@ -1743,7 +1806,7 @@
       "h1b_approvals": null,
       "h1b_window": "FY2022–2023",
       "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "dcf38928258912",
@@ -1764,28 +1827,7 @@
       "h1b_approvals": 283,
       "h1b_window": "FY2022–2023",
       "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
-    },
-    {
-      "id": "bb3ed6ef03a00d",
-      "company": "DSV - Global Transport and Logistics",
-      "role": "Junior Business Analyst, Warehouse & Logistics",
-      "location": "Bensenville, IL, United States",
-      "apply_url": "https://jobright.ai/jobs/info/6af7ecccc7349029d70998e4?utm_campaign=Business%20Analyst&utm_source=1103",
-      "source_name": "Jobright Business Analyst New Grad",
-      "source_url": "https://github.com/jobright-ai/2026-Business-Analyst-New-Grad",
-      "source_section": "Recent business analyst new-grad roles",
-      "role_family": "Business Ops",
-      "job_type": "New Grad",
-      "posted": "Nov 11",
-      "posted_bucket": "Open roles",
-      "sponsorship": "not-stated",
-      "sponsorship_scope": "source does not state a refusal",
-      "sponsorship_evidence": "Jobright includes this role in its recent Product Management new-grad feed. Sponsorship is not stated; verify the employer posting and role requirements before applying.",
-      "h1b_approvals": null,
-      "h1b_window": "FY2022–2023",
-      "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "12d6ff801a7b05",
@@ -1806,7 +1848,7 @@
       "h1b_approvals": null,
       "h1b_window": "FY2022–2023",
       "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "8d21ef23e12d06",
@@ -1827,7 +1869,7 @@
       "h1b_approvals": null,
       "h1b_window": "FY2022–2023",
       "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "f614338f821764",
@@ -1840,7 +1882,7 @@
       "source_section": "Not specified",
       "role_family": "Product",
       "job_type": "Internship",
-      "posted": "6d",
+      "posted": "8d",
       "posted_bucket": "Open roles",
       "sponsorship": "not-stated",
       "sponsorship_scope": "source does not state a refusal",
@@ -1848,7 +1890,7 @@
       "h1b_approvals": null,
       "h1b_window": "FY2022–2023",
       "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "d0c20dbe05e76c",
@@ -1861,7 +1903,7 @@
       "source_section": "Summer 2027",
       "role_family": "Product",
       "job_type": "Internship",
-      "posted": "27d",
+      "posted": "29d",
       "posted_bucket": "Open roles",
       "sponsorship": "not-stated",
       "sponsorship_scope": "source does not state a refusal",
@@ -1869,7 +1911,7 @@
       "h1b_approvals": null,
       "h1b_window": "FY2022–2023",
       "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "d283b5926872ef",
@@ -1890,7 +1932,7 @@
       "h1b_approvals": 18,
       "h1b_window": "FY2022–2023",
       "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "4b844c03f2f565",
@@ -1911,7 +1953,7 @@
       "h1b_approvals": 28,
       "h1b_window": "FY2022–2023",
       "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "29798cc9926c5f",
@@ -1932,7 +1974,7 @@
       "h1b_approvals": 28,
       "h1b_window": "FY2022–2023",
       "status": "closed",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "e77ff01bcb8790",
@@ -1953,7 +1995,7 @@
       "h1b_approvals": 39,
       "h1b_window": "FY2022–2023",
       "status": "closed",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "12fd1b27bfa035",
@@ -1974,7 +2016,7 @@
       "h1b_approvals": null,
       "h1b_window": "FY2022–2023",
       "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "d0717e663c9ad9",
@@ -1987,7 +2029,7 @@
       "source_section": "Summer 2027",
       "role_family": "Product",
       "job_type": "Internship",
-      "posted": "25d",
+      "posted": "27d",
       "posted_bucket": "Open roles",
       "sponsorship": "history",
       "sponsorship_scope": "company-level USCIS history",
@@ -1995,7 +2037,7 @@
       "h1b_approvals": 11,
       "h1b_window": "FY2022–2023",
       "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "b6ee6dfd4268dd",
@@ -2016,7 +2058,7 @@
       "h1b_approvals": 931,
       "h1b_window": "FY2022–2023",
       "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "8377eee21bb111",
@@ -2037,7 +2079,7 @@
       "h1b_approvals": 931,
       "h1b_window": "FY2022–2023",
       "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "5eb5d0b8c06918",
@@ -2058,7 +2100,7 @@
       "h1b_approvals": 2,
       "h1b_window": "FY2022–2023",
       "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "d701bbd7500cbb",
@@ -2079,7 +2121,70 @@
       "h1b_approvals": 499,
       "h1b_window": "FY2022–2023",
       "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
+    },
+    {
+      "id": "204d36812bbf95",
+      "company": "Hewlett Packard Enterprise",
+      "role": "Networking MBA Product Manager Graduate",
+      "location": "Roseville, CA, United States",
+      "apply_url": "https://jobright.ai/jobs/info/6afa6e3b1465de0d45f864d0?utm_campaign=Product%20Management&utm_source=1103",
+      "source_name": "Jobright Product Management New Grad",
+      "source_url": "https://github.com/jobright-ai/2026-Product-Management-New-Grad",
+      "source_section": "Recent product new-grad roles",
+      "role_family": "Product",
+      "job_type": "New Grad",
+      "posted": "Nov 16",
+      "posted_bucket": "Open roles",
+      "sponsorship": "history",
+      "sponsorship_scope": "company-level USCIS history",
+      "sponsorship_evidence": "USCIS history shows 499 approved H-1B petitions for a confidently matched employer in FY2022–2023. This is company history, not a promise for this role; no explicit refusal appears in the source listing.",
+      "h1b_approvals": 499,
+      "h1b_window": "FY2022–2023",
+      "status": "open",
+      "verified_at": "2026-11-17T00:15:16Z"
+    },
+    {
+      "id": "600827987f55cd",
+      "company": "Hewlett Packard Enterprise",
+      "role": "Product Management Graduate (Master's/MBA)",
+      "location": "Spring, Texas, United States",
+      "apply_url": "https://jobright.ai/jobs/info/6ab7165d62bb1fbd451dd0df?utm_campaign=Product%20Management&utm_source=1103",
+      "source_name": "Jobright Product Management New Grad",
+      "source_url": "https://github.com/jobright-ai/2026-Product-Management-New-Grad",
+      "source_section": "Recent product new-grad roles",
+      "role_family": "Product",
+      "job_type": "New Grad",
+      "posted": "Nov 16",
+      "posted_bucket": "Open roles",
+      "sponsorship": "history",
+      "sponsorship_scope": "company-level USCIS history",
+      "sponsorship_evidence": "USCIS history shows 499 approved H-1B petitions for a confidently matched employer in FY2022–2023. This is company history, not a promise for this role; no explicit refusal appears in the source listing.",
+      "h1b_approvals": 499,
+      "h1b_window": "FY2022–2023",
+      "status": "open",
+      "verified_at": "2026-11-17T00:15:16Z"
+    },
+    {
+      "id": "d39c7d5f494e75",
+      "company": "Hewlett Packard Enterprise",
+      "role": "Product Management Graduate (Master's/MBA)",
+      "location": "Spring, TX, United States",
+      "apply_url": "https://jobright.ai/jobs/info/6a91e328a27a2d3c9848a81f?utm_campaign=Product%20Management&utm_source=1103",
+      "source_name": "Jobright Product Management New Grad",
+      "source_url": "https://github.com/jobright-ai/2026-Product-Management-New-Grad",
+      "source_section": "Recent product new-grad roles",
+      "role_family": "Product",
+      "job_type": "New Grad",
+      "posted": "Nov 16",
+      "posted_bucket": "Open roles",
+      "sponsorship": "history",
+      "sponsorship_scope": "company-level USCIS history",
+      "sponsorship_evidence": "USCIS history shows 499 approved H-1B petitions for a confidently matched employer in FY2022–2023. This is company history, not a promise for this role; no explicit refusal appears in the source listing.",
+      "h1b_approvals": 499,
+      "h1b_window": "FY2022–2023",
+      "status": "open",
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "2425e4cfdfe7e5",
@@ -2100,7 +2205,7 @@
       "h1b_approvals": null,
       "h1b_window": "FY2022–2023",
       "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "30cc56d38b0b82",
@@ -2121,7 +2226,7 @@
       "h1b_approvals": null,
       "h1b_window": "FY2022–2023",
       "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "8940647a0a813b",
@@ -2134,7 +2239,7 @@
       "source_section": "Not specified",
       "role_family": "Product",
       "job_type": "Internship",
-      "posted": "16d",
+      "posted": "18d",
       "posted_bucket": "Open roles",
       "sponsorship": "history",
       "sponsorship_scope": "company-level USCIS history",
@@ -2142,7 +2247,7 @@
       "h1b_approvals": 167,
       "h1b_window": "FY2022–2023",
       "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "aaadf4b2a5d3a4",
@@ -2163,7 +2268,7 @@
       "h1b_approvals": 499,
       "h1b_window": "FY2022–2023",
       "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "1d770823bab93d",
@@ -2184,7 +2289,7 @@
       "h1b_approvals": null,
       "h1b_window": "FY2022–2023",
       "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "52d1ac260649e1",
@@ -2205,7 +2310,7 @@
       "h1b_approvals": null,
       "h1b_window": "FY2022–2023",
       "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "60cb8221bb1f3d",
@@ -2226,7 +2331,7 @@
       "h1b_approvals": null,
       "h1b_window": "FY2022–2023",
       "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "83cf3134f38235",
@@ -2247,7 +2352,7 @@
       "h1b_approvals": null,
       "h1b_window": "FY2022–2023",
       "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "37329bd656a7f3",
@@ -2268,7 +2373,7 @@
       "h1b_approvals": null,
       "h1b_window": "FY2022–2023",
       "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "81654e9a72f5f5",
@@ -2289,7 +2394,7 @@
       "h1b_approvals": null,
       "h1b_window": "FY2022–2023",
       "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "c38afcc5c12f1c",
@@ -2310,7 +2415,7 @@
       "h1b_approvals": null,
       "h1b_window": "FY2022–2023",
       "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "bef3018c486840",
@@ -2331,7 +2436,7 @@
       "h1b_approvals": null,
       "h1b_window": "FY2022–2023",
       "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "02c21f3355eb6a",
@@ -2344,7 +2449,7 @@
       "source_section": "Not specified",
       "role_family": "Product",
       "job_type": "Internship",
-      "posted": "16d",
+      "posted": "18d",
       "posted_bucket": "Open roles",
       "sponsorship": "not-stated",
       "sponsorship_scope": "source does not state a refusal",
@@ -2352,7 +2457,7 @@
       "h1b_approvals": null,
       "h1b_window": "FY2022–2023",
       "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "e24485dac036d4",
@@ -2365,7 +2470,7 @@
       "source_section": "Summer",
       "role_family": "Product",
       "job_type": "Internship",
-      "posted": "21d",
+      "posted": "23d",
       "posted_bucket": "Open roles",
       "sponsorship": "not-stated",
       "sponsorship_scope": "source does not state a refusal",
@@ -2373,7 +2478,7 @@
       "h1b_approvals": null,
       "h1b_window": "FY2022–2023",
       "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "e0623422b80642",
@@ -2386,7 +2491,7 @@
       "source_section": "Summer",
       "role_family": "Product",
       "job_type": "Internship",
-      "posted": "21d",
+      "posted": "23d",
       "posted_bucket": "Open roles",
       "sponsorship": "not-stated",
       "sponsorship_scope": "source does not state a refusal",
@@ -2394,7 +2499,7 @@
       "h1b_approvals": null,
       "h1b_window": "FY2022–2023",
       "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "cc4c236f4076f1",
@@ -2407,7 +2512,7 @@
       "source_section": "Not specified",
       "role_family": "Product",
       "job_type": "Internship",
-      "posted": "10d",
+      "posted": "12d",
       "posted_bucket": "Open roles",
       "sponsorship": "not-stated",
       "sponsorship_scope": "source does not state a refusal",
@@ -2415,7 +2520,7 @@
       "h1b_approvals": null,
       "h1b_window": "FY2022–2023",
       "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "0859437f0802a1",
@@ -2436,7 +2541,7 @@
       "h1b_approvals": null,
       "h1b_window": "FY2022–2023",
       "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "810924af25b2bf",
@@ -2457,7 +2562,7 @@
       "h1b_approvals": null,
       "h1b_window": "FY2022–2023",
       "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "dd0baa24996084",
@@ -2478,28 +2583,7 @@
       "h1b_approvals": 23,
       "h1b_window": "FY2022–2023",
       "status": "closed",
-      "verified_at": "2026-11-15T21:03:13Z"
-    },
-    {
-      "id": "a115d7b18a35a3",
-      "company": "IXL Learning",
-      "role": "IXL Associate Product Manager",
-      "location": "San Mateo, CA",
-      "apply_url": "https://zapply.jobs/l/d/greenhouse-ixllearning-8936808002?s=gh-new-grad-jobs-2027",
-      "source_name": "New Grad Jobs 2027",
-      "source_url": "https://github.com/zapplyjobs/New-Grad-Jobs-2027",
-      "source_section": "Software Engineering",
-      "role_family": "Product",
-      "job_type": "Entry Level",
-      "posted": "4d",
-      "posted_bucket": "Open roles",
-      "sponsorship": "history",
-      "sponsorship_scope": "company-level USCIS history",
-      "sponsorship_evidence": "USCIS history shows 23 approved H-1B petitions for a confidently matched employer in FY2022–2023. This is company history, not a promise for this role; no explicit refusal appears in the source listing.",
-      "h1b_approvals": 23,
-      "h1b_window": "FY2022–2023",
-      "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "a9f2a7341e23c7",
@@ -2512,7 +2596,7 @@
       "source_section": "Not specified",
       "role_family": "Product",
       "job_type": "Internship",
-      "posted": "12d",
+      "posted": "14d",
       "posted_bucket": "Open roles",
       "sponsorship": "not-stated",
       "sponsorship_scope": "source does not state a refusal",
@@ -2520,7 +2604,7 @@
       "h1b_approvals": null,
       "h1b_window": "FY2022–2023",
       "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "28ced2a1238c81",
@@ -2533,7 +2617,7 @@
       "source_section": "Summer",
       "role_family": "Product",
       "job_type": "Internship",
-      "posted": "14d",
+      "posted": "16d",
       "posted_bucket": "Open roles",
       "sponsorship": "not-stated",
       "sponsorship_scope": "source does not state a refusal",
@@ -2541,7 +2625,7 @@
       "h1b_approvals": 5,
       "h1b_window": "FY2022–2023",
       "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "9e5d15abc1bc29",
@@ -2562,7 +2646,7 @@
       "h1b_approvals": null,
       "h1b_window": "FY2022–2023",
       "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "3fbf871b58a306",
@@ -2583,49 +2667,7 @@
       "h1b_approvals": null,
       "h1b_window": "FY2022–2023",
       "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
-    },
-    {
-      "id": "2bef2300737971",
-      "company": "National Grid",
-      "role": "Graduate Development Program, Associate Product Manager, US Electric IT",
-      "location": "Syracuse, NY, United States",
-      "apply_url": "https://jobright.ai/jobs/info/6af16c962a5aac445563fbe3?utm_campaign=Product%20Management&utm_source=1103",
-      "source_name": "Jobright Product Management New Grad",
-      "source_url": "https://github.com/jobright-ai/2026-Product-Management-New-Grad",
-      "source_section": "Recent product new-grad roles",
-      "role_family": "Product",
-      "job_type": "New Grad",
-      "posted": "Nov 08",
-      "posted_bucket": "Open roles",
-      "sponsorship": "not-stated",
-      "sponsorship_scope": "source does not state a refusal",
-      "sponsorship_evidence": "Jobright includes this role in its recent Product Management new-grad feed. Sponsorship is not stated; verify the employer posting and role requirements before applying.",
-      "h1b_approvals": 2,
-      "h1b_window": "FY2022–2023",
-      "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
-    },
-    {
-      "id": "8d15a43bb028f4",
-      "company": "National Grid",
-      "role": "Graduate Development Program, Associate Product Manager, US Electric IT",
-      "location": "Waltham, MA, United States",
-      "apply_url": "https://jobright.ai/jobs/info/6af16b182a5aac445563fbae?utm_campaign=Product%20Management&utm_source=1103",
-      "source_name": "Jobright Product Management New Grad",
-      "source_url": "https://github.com/jobright-ai/2026-Product-Management-New-Grad",
-      "source_section": "Recent product new-grad roles",
-      "role_family": "Product",
-      "job_type": "New Grad",
-      "posted": "Nov 08",
-      "posted_bucket": "Open roles",
-      "sponsorship": "not-stated",
-      "sponsorship_scope": "source does not state a refusal",
-      "sponsorship_evidence": "Jobright includes this role in its recent Product Management new-grad feed. Sponsorship is not stated; verify the employer posting and role requirements before applying.",
-      "h1b_approvals": 2,
-      "h1b_window": "FY2022–2023",
-      "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "f6b362fea81c90",
@@ -2646,7 +2688,28 @@
       "h1b_approvals": 2,
       "h1b_window": "FY2022–2023",
       "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
+    },
+    {
+      "id": "8a04df0cbd9e1d",
+      "company": "Navy Federal Credit Union",
+      "role": "Summer Associate Internship (Product Strategist/Business Analyst)",
+      "location": "Pensacola, FL",
+      "apply_url": "https://www.linkedin.com/jobs/view/summer-associate-internship-product-strategist-business-analyst-at-navy-federal-credit-union-4465311420",
+      "source_name": "Summer 2027 Role Index",
+      "source_url": "https://github.com/NyXkim5/summer-2027-role-index",
+      "source_section": "Deep sweep auto-added, unvetted, wider net than the trackers",
+      "role_family": "Business Ops",
+      "job_type": "Internship",
+      "posted": "12 Nov",
+      "posted_bucket": "Open roles",
+      "sponsorship": "history",
+      "sponsorship_scope": "company-level USCIS history",
+      "sponsorship_evidence": "USCIS history shows 106 approved H-1B petitions for a confidently matched employer in FY2022–2023. This is company history, not a promise for this role; no explicit refusal appears in the source listing.",
+      "h1b_approvals": 106,
+      "h1b_window": "FY2022–2023",
+      "status": "open",
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "60040354bde501",
@@ -2667,7 +2730,7 @@
       "h1b_approvals": null,
       "h1b_window": "FY2022–2023",
       "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "2b17efad837b9e",
@@ -2688,7 +2751,7 @@
       "h1b_approvals": null,
       "h1b_window": "FY2022–2023",
       "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "0f99a5fb5e13bf",
@@ -2709,7 +2772,7 @@
       "h1b_approvals": null,
       "h1b_window": "FY2022–2023",
       "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "acc9c917055ee6",
@@ -2717,48 +2780,6 @@
       "role": "Product Management MBA Intern, Gaming, Content Creation, and PC AI - Summer 2027",
       "location": "Santa Clara, CA",
       "apply_url": "https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Product-Management-MBA-Intern--Gaming--Content-Creation--and-PC-AI---Summer-2027_JR2026962",
-      "source_name": "ApplyGuy 2027 Internships",
-      "source_url": "https://github.com/ApplyGuy/2027-Internships",
-      "source_section": "Summer 2027",
-      "role_family": "Product",
-      "job_type": "Internship",
-      "posted": "25d",
-      "posted_bucket": "Open roles",
-      "sponsorship": "history",
-      "sponsorship_scope": "company-level USCIS history",
-      "sponsorship_evidence": "USCIS history shows 1,526 approved H-1B petitions for a confidently matched employer in FY2022–2023. This is company history, not a promise for this role; no explicit refusal appears in the source listing.",
-      "h1b_approvals": 1526,
-      "h1b_window": "FY2022–2023",
-      "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
-    },
-    {
-      "id": "094ec545b9ebdf",
-      "company": "NVIDIA",
-      "role": "Product Management Space Compute MBA Intern - Summer 2027",
-      "location": "Santa Clara, CA",
-      "apply_url": "https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Product-Management-Space-Compute-MBA-Intern---Summer-2027_JR2029628",
-      "source_name": "ApplyGuy 2027 Internships",
-      "source_url": "https://github.com/ApplyGuy/2027-Internships",
-      "source_section": "Summer 2027",
-      "role_family": "Product",
-      "job_type": "Internship",
-      "posted": "6d",
-      "posted_bucket": "Open roles",
-      "sponsorship": "history",
-      "sponsorship_scope": "company-level USCIS history",
-      "sponsorship_evidence": "USCIS history shows 1,526 approved H-1B petitions for a confidently matched employer in FY2022–2023. This is company history, not a promise for this role; no explicit refusal appears in the source listing.",
-      "h1b_approvals": 1526,
-      "h1b_window": "FY2022–2023",
-      "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
-    },
-    {
-      "id": "06adb83092c940",
-      "company": "NVIDIA",
-      "role": "Product Manager MBA Intern, Enterprise AI - Summer 2027",
-      "location": "Santa Clara, CA",
-      "apply_url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Product-Manager-MBA-Intern--Enterprise-AI---Summer-2027_JR2026707",
       "source_name": "ApplyGuy 2027 Internships",
       "source_url": "https://github.com/ApplyGuy/2027-Internships",
       "source_section": "Summer 2027",
@@ -2772,7 +2793,49 @@
       "h1b_approvals": 1526,
       "h1b_window": "FY2022–2023",
       "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
+    },
+    {
+      "id": "094ec545b9ebdf",
+      "company": "NVIDIA",
+      "role": "Product Management Space Compute MBA Intern - Summer 2027",
+      "location": "Santa Clara, CA",
+      "apply_url": "https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Product-Management-Space-Compute-MBA-Intern---Summer-2027_JR2029628",
+      "source_name": "ApplyGuy 2027 Internships",
+      "source_url": "https://github.com/ApplyGuy/2027-Internships",
+      "source_section": "Summer 2027",
+      "role_family": "Product",
+      "job_type": "Internship",
+      "posted": "8d",
+      "posted_bucket": "Open roles",
+      "sponsorship": "history",
+      "sponsorship_scope": "company-level USCIS history",
+      "sponsorship_evidence": "USCIS history shows 1,526 approved H-1B petitions for a confidently matched employer in FY2022–2023. This is company history, not a promise for this role; no explicit refusal appears in the source listing.",
+      "h1b_approvals": 1526,
+      "h1b_window": "FY2022–2023",
+      "status": "open",
+      "verified_at": "2026-11-17T00:15:16Z"
+    },
+    {
+      "id": "06adb83092c940",
+      "company": "NVIDIA",
+      "role": "Product Manager MBA Intern, Enterprise AI - Summer 2027",
+      "location": "Santa Clara, CA",
+      "apply_url": "https://www.linkedin.com/jobs/view/product-manager-mba-intern-enterprise-ai-summer-2027-at-nvidia-4480410020",
+      "source_name": "Summer 2027 Role Index",
+      "source_url": "https://github.com/NyXkim5/summer-2027-role-index",
+      "source_section": "Deep sweep auto-added, unvetted, wider net than the trackers",
+      "role_family": "Product",
+      "job_type": "Internship",
+      "posted": "10 Nov",
+      "posted_bucket": "Open roles",
+      "sponsorship": "history",
+      "sponsorship_scope": "company-level USCIS history",
+      "sponsorship_evidence": "USCIS history shows 1,526 approved H-1B petitions for a confidently matched employer in FY2022–2023. This is company history, not a promise for this role; no explicit refusal appears in the source listing.",
+      "h1b_approvals": 1526,
+      "h1b_window": "FY2022–2023",
+      "status": "open",
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "5d65188c20dafa",
@@ -2785,7 +2848,7 @@
       "source_section": "Not specified",
       "role_family": "Product",
       "job_type": "Internship",
-      "posted": "13d",
+      "posted": "15d",
       "posted_bucket": "Open roles",
       "sponsorship": "not-stated",
       "sponsorship_scope": "source does not state a refusal",
@@ -2793,7 +2856,7 @@
       "h1b_approvals": null,
       "h1b_window": "FY2022–2023",
       "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "6e9e0ff90b12dd",
@@ -2814,7 +2877,7 @@
       "h1b_approvals": 229,
       "h1b_window": "FY2022–2023",
       "status": "closed",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "3d9fb03b0ef0e5",
@@ -2835,7 +2898,7 @@
       "h1b_approvals": null,
       "h1b_window": "FY2022–2023",
       "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "b6d6d495f8d579",
@@ -2856,7 +2919,7 @@
       "h1b_approvals": 15,
       "h1b_window": "FY2022–2023",
       "status": "closed",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "fcfd92d6920f5d",
@@ -2877,7 +2940,7 @@
       "h1b_approvals": 15,
       "h1b_window": "FY2022–2023",
       "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "1338cc9d0a2076",
@@ -2898,7 +2961,7 @@
       "h1b_approvals": 2,
       "h1b_window": "FY2022–2023",
       "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "f0c978dc3dbec6",
@@ -2919,7 +2982,7 @@
       "h1b_approvals": null,
       "h1b_window": "FY2022–2023",
       "status": "closed",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "b9ad62f7736c6a",
@@ -2940,7 +3003,7 @@
       "h1b_approvals": null,
       "h1b_window": "FY2022–2023",
       "status": "closed",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "44ac97f780ddeb",
@@ -2961,7 +3024,7 @@
       "h1b_approvals": null,
       "h1b_window": "FY2022–2023",
       "status": "closed",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "e42b9be8348ca7",
@@ -2974,7 +3037,7 @@
       "source_section": "Not specified",
       "role_family": "Product",
       "job_type": "Internship",
-      "posted": "20d",
+      "posted": "22d",
       "posted_bucket": "Open roles",
       "sponsorship": "not-stated",
       "sponsorship_scope": "source does not state a refusal",
@@ -2982,7 +3045,7 @@
       "h1b_approvals": 2,
       "h1b_window": "FY2022–2023",
       "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "4e234e46bf2278",
@@ -2995,7 +3058,7 @@
       "source_section": "Summer",
       "role_family": "Product",
       "job_type": "Internship",
-      "posted": "13d",
+      "posted": "15d",
       "posted_bucket": "Open roles",
       "sponsorship": "not-stated",
       "sponsorship_scope": "source does not state a refusal",
@@ -3003,7 +3066,7 @@
       "h1b_approvals": null,
       "h1b_window": "FY2022–2023",
       "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "1911c40817d10d",
@@ -3016,7 +3079,7 @@
       "source_section": "Not specified",
       "role_family": "Product",
       "job_type": "Internship",
-      "posted": "5d",
+      "posted": "7d",
       "posted_bucket": "Open roles",
       "sponsorship": "not-stated",
       "sponsorship_scope": "source does not state a refusal",
@@ -3024,7 +3087,7 @@
       "h1b_approvals": null,
       "h1b_window": "FY2022–2023",
       "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "6ad25f60a02bad",
@@ -3037,7 +3100,7 @@
       "source_section": "Summer 2027",
       "role_family": "Product",
       "job_type": "Internship",
-      "posted": "24d",
+      "posted": "26d",
       "posted_bucket": "Open roles",
       "sponsorship": "history",
       "sponsorship_scope": "company-level USCIS history",
@@ -3045,28 +3108,7 @@
       "h1b_approvals": 22,
       "h1b_window": "FY2022–2023",
       "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
-    },
-    {
-      "id": "f0ed3f36325124",
-      "company": "Peraton",
-      "role": "Junior Business Analyst–Fish & Wildlife Ecological Services",
-      "location": "Maryland, United States · Remote",
-      "apply_url": "https://jobright.ai/jobs/info/6af22c9962fb9f5fcd895533?utm_campaign=Business%20Analyst&utm_source=1103",
-      "source_name": "Jobright Business Analyst New Grad",
-      "source_url": "https://github.com/jobright-ai/2026-Business-Analyst-New-Grad",
-      "source_section": "Recent business analyst new-grad roles",
-      "role_family": "Business Ops",
-      "job_type": "New Grad",
-      "posted": "Nov 09",
-      "posted_bucket": "Open roles",
-      "sponsorship": "not-stated",
-      "sponsorship_scope": "source does not state a refusal",
-      "sponsorship_evidence": "Jobright includes this role in its recent Product Management new-grad feed. Sponsorship is not stated; verify the employer posting and role requirements before applying.",
-      "h1b_approvals": null,
-      "h1b_window": "FY2022–2023",
-      "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "5d0feda0779c30",
@@ -3087,7 +3129,7 @@
       "h1b_approvals": null,
       "h1b_window": "FY2022–2023",
       "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "cae1567719c5ff",
@@ -3108,7 +3150,7 @@
       "h1b_approvals": 343,
       "h1b_window": "FY2022–2023",
       "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "465eb06646f7c9",
@@ -3129,7 +3171,28 @@
       "h1b_approvals": null,
       "h1b_window": "FY2022–2023",
       "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
+    },
+    {
+      "id": "fcd39f483457b4",
+      "company": "Popstroke",
+      "role": "Associate Business Analyst(Entry Level)",
+      "location": "Jupiter, FL",
+      "apply_url": "https://ats.rippling.com/popstroke-job-board-1924/jobs/2d809e59-f51d-4f5f-ac31-e3268675febc",
+      "source_name": "SearchTern ATS Feed",
+      "source_url": "https://github.com/KSaifStack/SearchTern-Listings",
+      "source_section": "U.S. internships and new-grad roles",
+      "role_family": "Business Ops",
+      "job_type": "New Grad",
+      "posted": "Nov 6",
+      "posted_bucket": "Open roles",
+      "sponsorship": "not-stated",
+      "sponsorship_scope": "source does not state a refusal",
+      "sponsorship_evidence": "SearchTern links directly to the employer ATS. Its captured description does not state a sponsorship refusal or U.S.-citizenship requirement; verify the live posting before applying.",
+      "h1b_approvals": null,
+      "h1b_window": "FY2022–2023",
+      "status": "open",
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "c0d825e56d4047",
@@ -3150,7 +3213,7 @@
       "h1b_approvals": 85,
       "h1b_window": "FY2022–2023",
       "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "dac3c3dc6adf36",
@@ -3171,7 +3234,7 @@
       "h1b_approvals": null,
       "h1b_window": "FY2022–2023",
       "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "7ca7dacf071d14",
@@ -3184,7 +3247,7 @@
       "source_section": "Not specified",
       "role_family": "Product",
       "job_type": "Internship",
-      "posted": "16d",
+      "posted": "18d",
       "posted_bucket": "Open roles",
       "sponsorship": "not-stated",
       "sponsorship_scope": "source does not state a refusal",
@@ -3192,7 +3255,7 @@
       "h1b_approvals": null,
       "h1b_window": "FY2022–2023",
       "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "27b310306ef95d",
@@ -3213,7 +3276,7 @@
       "h1b_approvals": null,
       "h1b_window": "FY2022–2023",
       "status": "closed",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "a261fc2a7a6ee7",
@@ -3234,7 +3297,7 @@
       "h1b_approvals": null,
       "h1b_window": "FY2022–2023",
       "status": "closed",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "845f22ebd03aa9",
@@ -3255,7 +3318,7 @@
       "h1b_approvals": null,
       "h1b_window": "FY2022–2023",
       "status": "closed",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "a5819b92cbb972",
@@ -3268,7 +3331,7 @@
       "source_section": "Recent product new-grad roles",
       "role_family": "Product",
       "job_type": "New Grad",
-      "posted": "Nov 14",
+      "posted": "Nov 16",
       "posted_bucket": "Open roles",
       "sponsorship": "history",
       "sponsorship_scope": "company-level USCIS history",
@@ -3276,7 +3339,7 @@
       "h1b_approvals": 186,
       "h1b_window": "FY2022–2023",
       "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "a57c51f9117d8c",
@@ -3297,7 +3360,7 @@
       "h1b_approvals": 186,
       "h1b_window": "FY2022–2023",
       "status": "closed",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "9489ef6fd28a19",
@@ -3318,7 +3381,7 @@
       "h1b_approvals": null,
       "h1b_window": "FY2022–2023",
       "status": "closed",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "37389a8556ef6d",
@@ -3331,7 +3394,7 @@
       "source_section": "Summer 2027",
       "role_family": "Product",
       "job_type": "Internship",
-      "posted": "4d",
+      "posted": "6d",
       "posted_bucket": "Open roles",
       "sponsorship": "not-stated",
       "sponsorship_scope": "source does not state a refusal",
@@ -3339,7 +3402,7 @@
       "h1b_approvals": null,
       "h1b_window": "FY2022–2023",
       "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "c7383ac4324ea8",
@@ -3352,7 +3415,7 @@
       "source_section": "Summer 2027",
       "role_family": "Product",
       "job_type": "Internship",
-      "posted": "5d",
+      "posted": "7d",
       "posted_bucket": "Open roles",
       "sponsorship": "not-stated",
       "sponsorship_scope": "source does not state a refusal",
@@ -3360,7 +3423,7 @@
       "h1b_approvals": null,
       "h1b_window": "FY2022–2023",
       "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "c107482bb19279",
@@ -3373,7 +3436,7 @@
       "source_section": "Not specified",
       "role_family": "Product",
       "job_type": "Internship",
-      "posted": "19d",
+      "posted": "21d",
       "posted_bucket": "Open roles",
       "sponsorship": "not-stated",
       "sponsorship_scope": "source does not state a refusal",
@@ -3381,7 +3444,7 @@
       "h1b_approvals": null,
       "h1b_window": "FY2022–2023",
       "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "afdf1d9d5dd06d",
@@ -3402,7 +3465,7 @@
       "h1b_approvals": null,
       "h1b_window": "FY2022–2023",
       "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "ab00dcffe3490f",
@@ -3423,7 +3486,7 @@
       "h1b_approvals": null,
       "h1b_window": "FY2022–2023",
       "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "2ac98a02f30628",
@@ -3444,7 +3507,7 @@
       "h1b_approvals": 10,
       "h1b_window": "FY2022–2023",
       "status": "closed",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "44108d1bb996c0",
@@ -3457,7 +3520,7 @@
       "source_section": "Spring 2027",
       "role_family": "Product",
       "job_type": "Internship",
-      "posted": "18d",
+      "posted": "20d",
       "posted_bucket": "Open roles",
       "sponsorship": "not-stated",
       "sponsorship_scope": "source does not state a refusal",
@@ -3465,7 +3528,7 @@
       "h1b_approvals": null,
       "h1b_window": "FY2022–2023",
       "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "4a87fa93d57af0",
@@ -3486,7 +3549,7 @@
       "h1b_approvals": null,
       "h1b_window": "FY2022–2023",
       "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "18983127136fbc",
@@ -3507,7 +3570,7 @@
       "h1b_approvals": null,
       "h1b_window": "FY2022–2023",
       "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "09196fb31ea82b",
@@ -3520,7 +3583,7 @@
       "source_section": "Spring 2027",
       "role_family": "Product",
       "job_type": "Internship",
-      "posted": "16d",
+      "posted": "18d",
       "posted_bucket": "Open roles",
       "sponsorship": "not-stated",
       "sponsorship_scope": "source does not state a refusal",
@@ -3528,7 +3591,7 @@
       "h1b_approvals": null,
       "h1b_window": "FY2022–2023",
       "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "d936b0fac2b6a2",
@@ -3541,7 +3604,7 @@
       "source_section": "Spring 2027",
       "role_family": "Product",
       "job_type": "Internship",
-      "posted": "17d",
+      "posted": "19d",
       "posted_bucket": "Open roles",
       "sponsorship": "not-stated",
       "sponsorship_scope": "source does not state a refusal",
@@ -3549,7 +3612,7 @@
       "h1b_approvals": null,
       "h1b_window": "FY2022–2023",
       "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "d03b24e99e1a33",
@@ -3570,7 +3633,7 @@
       "h1b_approvals": 26,
       "h1b_window": "FY2022–2023",
       "status": "closed",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "653fa392689538",
@@ -3591,7 +3654,7 @@
       "h1b_approvals": 26,
       "h1b_window": "FY2022–2023",
       "status": "closed",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "60fbd65bc82eea",
@@ -3612,7 +3675,7 @@
       "h1b_approvals": 26,
       "h1b_window": "FY2022–2023",
       "status": "closed",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "eaf0c6fe6c3c8b",
@@ -3625,7 +3688,7 @@
       "source_section": "Summer 2027",
       "role_family": "Product",
       "job_type": "Internship",
-      "posted": "16d",
+      "posted": "18d",
       "posted_bucket": "Open roles",
       "sponsorship": "history",
       "sponsorship_scope": "company-level USCIS history",
@@ -3633,7 +3696,7 @@
       "h1b_approvals": 322,
       "h1b_window": "FY2022–2023",
       "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "17f434378d069e",
@@ -3654,7 +3717,7 @@
       "h1b_approvals": 322,
       "h1b_window": "FY2022–2023",
       "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "c9a6a661e65412",
@@ -3667,7 +3730,7 @@
       "source_section": "Not specified",
       "role_family": "Product",
       "job_type": "Internship",
-      "posted": "17d",
+      "posted": "19d",
       "posted_bucket": "Open roles",
       "sponsorship": "history",
       "sponsorship_scope": "company-level USCIS history",
@@ -3675,7 +3738,28 @@
       "h1b_approvals": 54,
       "h1b_window": "FY2022–2023",
       "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
+    },
+    {
+      "id": "02218818833793",
+      "company": "SoTalent",
+      "role": "Business Analyst Intern",
+      "location": "Springfield, MA",
+      "apply_url": "https://www.linkedin.com/jobs/view/business-analyst-intern-at-sotalent-4489738401",
+      "source_name": "Summer 2027 Role Index",
+      "source_url": "https://github.com/NyXkim5/summer-2027-role-index",
+      "source_section": "Deep sweep auto-added, unvetted, wider net than the trackers",
+      "role_family": "Business Ops",
+      "job_type": "Internship",
+      "posted": "16 Nov",
+      "posted_bucket": "Open roles",
+      "sponsorship": "not-stated",
+      "sponsorship_scope": "source does not state a refusal",
+      "sponsorship_evidence": "The source does not state that sponsorship is unavailable. Keep under the default eligibility rule, then verify the employer posting before applying.",
+      "h1b_approvals": null,
+      "h1b_window": "FY2022–2023",
+      "status": "open",
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "516a8472162aca",
@@ -3696,7 +3780,7 @@
       "h1b_approvals": null,
       "h1b_window": "FY2022–2023",
       "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "c2429a51535c60",
@@ -3717,7 +3801,7 @@
       "h1b_approvals": null,
       "h1b_window": "FY2022–2023",
       "status": "closed",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "46ed31cc8fb4de",
@@ -3730,7 +3814,7 @@
       "source_section": "Summer",
       "role_family": "Product",
       "job_type": "Internship",
-      "posted": "10d",
+      "posted": "12d",
       "posted_bucket": "Open roles",
       "sponsorship": "not-stated",
       "sponsorship_scope": "source does not state a refusal",
@@ -3738,7 +3822,7 @@
       "h1b_approvals": null,
       "h1b_window": "FY2022–2023",
       "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "90929ff7332eb8",
@@ -3759,7 +3843,28 @@
       "h1b_approvals": 441,
       "h1b_window": "FY2022–2023",
       "status": "closed",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
+    },
+    {
+      "id": "e4e17d0784758b",
+      "company": "Stripe",
+      "role": "Product Manager: New Grad Accelerator",
+      "location": "San Francisco, CA",
+      "apply_url": "https://www.linkedin.com/jobs/view/product-manager-new-grad-accelerator-at-stripe-4467937351",
+      "source_name": "Summer 2027 Role Index",
+      "source_url": "https://github.com/NyXkim5/summer-2027-role-index",
+      "source_section": "Deep sweep auto-added, unvetted, wider net than the trackers",
+      "role_family": "Product",
+      "job_type": "New Grad",
+      "posted": "16 Nov",
+      "posted_bucket": "Open roles",
+      "sponsorship": "history",
+      "sponsorship_scope": "company-level USCIS history",
+      "sponsorship_evidence": "USCIS history shows 441 approved H-1B petitions for a confidently matched employer in FY2022–2023. This is company history, not a promise for this role; no explicit refusal appears in the source listing.",
+      "h1b_approvals": 441,
+      "h1b_window": "FY2022–2023",
+      "status": "open",
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "dbe0e8ce81ec28",
@@ -3780,7 +3885,7 @@
       "h1b_approvals": 441,
       "h1b_window": "FY2022–2023",
       "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "2508db86dbb83a",
@@ -3801,7 +3906,7 @@
       "h1b_approvals": null,
       "h1b_window": "FY2022–2023",
       "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "b35f7fc8581078",
@@ -3814,7 +3919,7 @@
       "source_section": "Not specified",
       "role_family": "Product",
       "job_type": "Internship",
-      "posted": "16d",
+      "posted": "18d",
       "posted_bucket": "Open roles",
       "sponsorship": "not-stated",
       "sponsorship_scope": "source does not state a refusal",
@@ -3822,7 +3927,28 @@
       "h1b_approvals": null,
       "h1b_window": "FY2022–2023",
       "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
+    },
+    {
+      "id": "40b32c638b16cf",
+      "company": "The Campbell's Company",
+      "role": "Business Analyst (Co-op), DA&AI",
+      "location": "United States",
+      "apply_url": "https://www.linkedin.com/jobs/view/business-analyst-co-op-da-ai-at-the-campbell-s-company-4428123581",
+      "source_name": "Summer 2027 Role Index",
+      "source_url": "https://github.com/NyXkim5/summer-2027-role-index",
+      "source_section": "Deep sweep auto-added, unvetted, wider net than the trackers",
+      "role_family": "Business Ops",
+      "job_type": "Internship",
+      "posted": "11 Nov",
+      "posted_bucket": "Open roles",
+      "sponsorship": "not-stated",
+      "sponsorship_scope": "source does not state a refusal",
+      "sponsorship_evidence": "The source does not state that sponsorship is unavailable. Keep under the default eligibility rule, then verify the employer posting before applying.",
+      "h1b_approvals": null,
+      "h1b_window": "FY2022–2023",
+      "status": "open",
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "ee9f1c2635d025",
@@ -3835,7 +3961,7 @@
       "source_section": "Not specified",
       "role_family": "Product",
       "job_type": "Internship",
-      "posted": "16d",
+      "posted": "18d",
       "posted_bucket": "Open roles",
       "sponsorship": "history",
       "sponsorship_scope": "company-level USCIS history",
@@ -3843,7 +3969,7 @@
       "h1b_approvals": 52,
       "h1b_window": "FY2022–2023",
       "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "bcaa7d18296d2c",
@@ -3864,7 +3990,7 @@
       "h1b_approvals": 442,
       "h1b_window": "FY2022–2023",
       "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "57c5535d5d4614",
@@ -3885,7 +4011,7 @@
       "h1b_approvals": 442,
       "h1b_window": "FY2022–2023",
       "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "e3be49d82afda9",
@@ -3906,7 +4032,7 @@
       "h1b_approvals": 442,
       "h1b_window": "FY2022–2023",
       "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "3bb3e84259b68b",
@@ -3927,7 +4053,7 @@
       "h1b_approvals": 442,
       "h1b_window": "FY2022–2023",
       "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "7d1b956ab09150",
@@ -3948,7 +4074,7 @@
       "h1b_approvals": 442,
       "h1b_window": "FY2022–2023",
       "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "e40f79285eedfa",
@@ -3969,7 +4095,7 @@
       "h1b_approvals": 442,
       "h1b_window": "FY2022–2023",
       "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "1e8bc1613945dc",
@@ -3990,7 +4116,7 @@
       "h1b_approvals": 442,
       "h1b_window": "FY2022–2023",
       "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "80a640429a461f",
@@ -4011,7 +4137,7 @@
       "h1b_approvals": 442,
       "h1b_window": "FY2022–2023",
       "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "98c488f5295fdc",
@@ -4032,7 +4158,7 @@
       "h1b_approvals": 442,
       "h1b_window": "FY2022–2023",
       "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "720623d6a6114b",
@@ -4053,7 +4179,7 @@
       "h1b_approvals": 442,
       "h1b_window": "FY2022–2023",
       "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "42bfe95b5012a1",
@@ -4074,7 +4200,7 @@
       "h1b_approvals": 442,
       "h1b_window": "FY2022–2023",
       "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "b5170ab4cd6864",
@@ -4095,7 +4221,7 @@
       "h1b_approvals": 442,
       "h1b_window": "FY2022–2023",
       "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "52ee603f40da6d",
@@ -4116,7 +4242,28 @@
       "h1b_approvals": 442,
       "h1b_window": "FY2022–2023",
       "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
+    },
+    {
+      "id": "c68a899704bec3",
+      "company": "TikTok",
+      "role": "Product Manager Graduate (TikTok LIVE - Platform Trust And Ecosystem) - 2027 Start",
+      "location": "San Jose, CA, United States",
+      "apply_url": "https://jobright.ai/jobs/info/6aded84b9e3e874dbfba9ad6?utm_campaign=Product%20Management&utm_source=1103",
+      "source_name": "Jobright Product Management New Grad",
+      "source_url": "https://github.com/jobright-ai/2026-Product-Management-New-Grad",
+      "source_section": "Recent product new-grad roles",
+      "role_family": "Product",
+      "job_type": "New Grad",
+      "posted": "Nov 16",
+      "posted_bucket": "Open roles",
+      "sponsorship": "history",
+      "sponsorship_scope": "company-level USCIS history",
+      "sponsorship_evidence": "USCIS history shows 442 approved H-1B petitions for a confidently matched employer in FY2022–2023. This is company history, not a promise for this role; no explicit refusal appears in the source listing.",
+      "h1b_approvals": 442,
+      "h1b_window": "FY2022–2023",
+      "status": "open",
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "fbe649c7308dda",
@@ -4137,7 +4284,7 @@
       "h1b_approvals": 442,
       "h1b_window": "FY2022–2023",
       "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "87687b0f789bcf",
@@ -4158,7 +4305,7 @@
       "h1b_approvals": 442,
       "h1b_window": "FY2022–2023",
       "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "2a90e6b591599b",
@@ -4179,7 +4326,7 @@
       "h1b_approvals": null,
       "h1b_window": "FY2022–2023",
       "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "f83f9a18f7a9a8",
@@ -4192,7 +4339,7 @@
       "source_section": "Summer 2027",
       "role_family": "Product",
       "job_type": "Internship",
-      "posted": "17d",
+      "posted": "19d",
       "posted_bucket": "Open roles",
       "sponsorship": "not-stated",
       "sponsorship_scope": "source does not state a refusal",
@@ -4200,7 +4347,7 @@
       "h1b_approvals": null,
       "h1b_window": "FY2022–2023",
       "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "7e57ff64068390",
@@ -4213,7 +4360,7 @@
       "source_section": "Summer 2027",
       "role_family": "Product",
       "job_type": "Internship",
-      "posted": "18d",
+      "posted": "20d",
       "posted_bucket": "Open roles",
       "sponsorship": "not-stated",
       "sponsorship_scope": "source does not state a refusal",
@@ -4221,7 +4368,7 @@
       "h1b_approvals": null,
       "h1b_window": "FY2022–2023",
       "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "030116e7ebbfb9",
@@ -4234,7 +4381,7 @@
       "source_section": "Summer 2027",
       "role_family": "Product",
       "job_type": "Internship",
-      "posted": "13d",
+      "posted": "15d",
       "posted_bucket": "Open roles",
       "sponsorship": "not-stated",
       "sponsorship_scope": "source does not state a refusal",
@@ -4242,7 +4389,7 @@
       "h1b_approvals": null,
       "h1b_window": "FY2022–2023",
       "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "b0cab5d6192cd9",
@@ -4255,7 +4402,7 @@
       "source_section": "Summer 2027",
       "role_family": "Product Ops",
       "job_type": "Internship",
-      "posted": "13d",
+      "posted": "15d",
       "posted_bucket": "Open roles",
       "sponsorship": "not-stated",
       "sponsorship_scope": "source does not state a refusal",
@@ -4263,7 +4410,7 @@
       "h1b_approvals": null,
       "h1b_window": "FY2022–2023",
       "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "7baf80d403898f",
@@ -4284,7 +4431,7 @@
       "h1b_approvals": null,
       "h1b_window": "FY2022–2023",
       "status": "closed",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "c2233ad8a8e997",
@@ -4297,7 +4444,7 @@
       "source_section": "Summer 2027",
       "role_family": "Product",
       "job_type": "Internship",
-      "posted": "19d",
+      "posted": "21d",
       "posted_bucket": "Open roles",
       "sponsorship": "not-stated",
       "sponsorship_scope": "source does not state a refusal",
@@ -4305,7 +4452,7 @@
       "h1b_approvals": null,
       "h1b_window": "FY2022–2023",
       "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "5a7a673e208341",
@@ -4318,7 +4465,7 @@
       "source_section": "Summer 2027",
       "role_family": "Product Ops",
       "job_type": "Internship",
-      "posted": "10d",
+      "posted": "12d",
       "posted_bucket": "Open roles",
       "sponsorship": "history",
       "sponsorship_scope": "company-level USCIS history",
@@ -4326,7 +4473,7 @@
       "h1b_approvals": 73,
       "h1b_window": "FY2022–2023",
       "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "fb14f00d9a0783",
@@ -4339,7 +4486,7 @@
       "source_section": "Summer 2027",
       "role_family": "Product Ops",
       "job_type": "Internship",
-      "posted": "10d",
+      "posted": "12d",
       "posted_bucket": "Open roles",
       "sponsorship": "history",
       "sponsorship_scope": "company-level USCIS history",
@@ -4347,49 +4494,7 @@
       "h1b_approvals": 73,
       "h1b_window": "FY2022–2023",
       "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
-    },
-    {
-      "id": "b5621578e216be",
-      "company": "Volkswagen Financial Services (UK)",
-      "role": "Junior Business Analyst",
-      "location": "Delaware Drive",
-      "apply_url": "https://jobright.ai/jobs/info/6af45e6155dfd18e245c4284?utm_campaign=Business%20Analyst&utm_source=1103",
-      "source_name": "Jobright Business Analyst New Grad",
-      "source_url": "https://github.com/jobright-ai/2026-Business-Analyst-New-Grad",
-      "source_section": "Recent business analyst new-grad roles",
-      "role_family": "Business Ops",
-      "job_type": "New Grad",
-      "posted": "Nov 11",
-      "posted_bucket": "Open roles",
-      "sponsorship": "not-stated",
-      "sponsorship_scope": "source does not state a refusal",
-      "sponsorship_evidence": "Jobright includes this role in its recent Product Management new-grad feed. Sponsorship is not stated; verify the employer posting and role requirements before applying.",
-      "h1b_approvals": null,
-      "h1b_window": "FY2022–2023",
-      "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
-    },
-    {
-      "id": "af1ba11f79f5da",
-      "company": "Volkswagen Financial Services (UK)",
-      "role": "Junior Business Analyst",
-      "location": "Milton Keynes, England, United Kingdom",
-      "apply_url": "https://jobright.ai/jobs/info/6af4591642ec235b83f13f05?utm_campaign=Business%20Analyst&utm_source=1103",
-      "source_name": "Jobright Business Analyst New Grad",
-      "source_url": "https://github.com/jobright-ai/2026-Business-Analyst-New-Grad",
-      "source_section": "Recent business analyst new-grad roles",
-      "role_family": "Business Ops",
-      "job_type": "New Grad",
-      "posted": "Nov 11",
-      "posted_bucket": "Open roles",
-      "sponsorship": "not-stated",
-      "sponsorship_scope": "source does not state a refusal",
-      "sponsorship_evidence": "Jobright includes this role in its recent Product Management new-grad feed. Sponsorship is not stated; verify the employer posting and role requirements before applying.",
-      "h1b_approvals": null,
-      "h1b_window": "FY2022–2023",
-      "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "08afc457d014cd",
@@ -4410,28 +4515,28 @@
       "h1b_approvals": null,
       "h1b_window": "FY2022–2023",
       "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
-      "id": "e6867413e6af4d",
-      "company": "WB Games Boston",
-      "role": "WB Games Product Management Co-op: Needham, MA - January-May 2027",
-      "location": "Needham, MA, United States",
-      "apply_url": "https://jobright.ai/jobs/info/6af2171f8cbcfef4a59d8137?utm_campaign=Product%20Management&utm_source=1103",
-      "source_name": "Jobright Product Management New Grad",
-      "source_url": "https://github.com/jobright-ai/2026-Product-Management-New-Grad",
-      "source_section": "Recent product new-grad roles",
+      "id": "21b1b12c1bbb04",
+      "company": "Wattswater",
+      "role": "Product Management Co-op, Jan-June 2027",
+      "location": "Menomonee Falls, WI",
+      "apply_url": "https://wattswater.wd5.myworkdayjobs.com/external/job/Menomonee-Falls-WI/Product-Management-Co-op--Jan-June-2027_10017702-1",
+      "source_name": "ApplyGuy 2027 Internships",
+      "source_url": "https://github.com/ApplyGuy/2027-Internships",
+      "source_section": "2027",
       "role_family": "Product",
-      "job_type": "New Grad",
-      "posted": "Nov 09",
+      "job_type": "Internship",
+      "posted": "4d",
       "posted_bucket": "Open roles",
       "sponsorship": "not-stated",
       "sponsorship_scope": "source does not state a refusal",
-      "sponsorship_evidence": "Jobright includes this role in its recent Product Management new-grad feed. Sponsorship is not stated; verify the employer posting and role requirements before applying.",
+      "sponsorship_evidence": "ApplyGuy reports this listing as open and links to the employer posting, but does not provide a role-specific sponsorship decision. Verify the employer posting before applying.",
       "h1b_approvals": null,
       "h1b_window": "FY2022–2023",
       "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "c6f41b5571f9a2",
@@ -4452,7 +4557,7 @@
       "h1b_approvals": null,
       "h1b_window": "FY2022–2023",
       "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "d34e6f304548cd",
@@ -4465,7 +4570,7 @@
       "source_section": "Not specified",
       "role_family": "Product",
       "job_type": "Internship",
-      "posted": "20d",
+      "posted": "22d",
       "posted_bucket": "Open roles",
       "sponsorship": "not-stated",
       "sponsorship_scope": "source does not state a refusal",
@@ -4473,7 +4578,7 @@
       "h1b_approvals": null,
       "h1b_window": "FY2022–2023",
       "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "f8fc3c0a0f008c",
@@ -4486,7 +4591,7 @@
       "source_section": "Summer 2027",
       "role_family": "Product",
       "job_type": "Internship",
-      "posted": "20d",
+      "posted": "22d",
       "posted_bucket": "Open roles",
       "sponsorship": "not-stated",
       "sponsorship_scope": "source does not state a refusal",
@@ -4494,7 +4599,7 @@
       "h1b_approvals": null,
       "h1b_window": "FY2022–2023",
       "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "b553258fb09617",
@@ -4507,7 +4612,7 @@
       "source_section": "Summer 2027",
       "role_family": "Product",
       "job_type": "Internship",
-      "posted": "26d",
+      "posted": "28d",
       "posted_bucket": "Open roles",
       "sponsorship": "not-stated",
       "sponsorship_scope": "source does not state a refusal",
@@ -4515,7 +4620,7 @@
       "h1b_approvals": null,
       "h1b_window": "FY2022–2023",
       "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "e7df6b37e0add8",
@@ -4536,7 +4641,7 @@
       "h1b_approvals": null,
       "h1b_window": "FY2022–2023",
       "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "af561e472599ec",
@@ -4557,7 +4662,7 @@
       "h1b_approvals": null,
       "h1b_window": "FY2022–2023",
       "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "c06c11c76f2e6c",
@@ -4577,8 +4682,8 @@
       "sponsorship_evidence": "The source does not state that sponsorship is unavailable. Keep under the default eligibility rule, then verify the employer posting before applying.",
       "h1b_approvals": null,
       "h1b_window": "FY2022–2023",
-      "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "status": "closed",
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "b635d3a609e70a",
@@ -4599,7 +4704,7 @@
       "h1b_approvals": null,
       "h1b_window": "FY2022–2023",
       "status": "closed",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "a59a39a3ae8938",
@@ -4620,7 +4725,28 @@
       "h1b_approvals": null,
       "h1b_window": "FY2022–2023",
       "status": "closed",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
+    },
+    {
+      "id": "a2f569d54c8d0e",
+      "company": "Zipline",
+      "role": "Sales Operations Analyst Intern, Summer 2027",
+      "location": "South San Francisco",
+      "apply_url": "https://www.zipline.com/open-roles?gh_jid=7929801003",
+      "source_name": "Summer 2027 Role Index",
+      "source_url": "https://github.com/NyXkim5/summer-2027-role-index",
+      "source_section": "Business, strategy & operations new grad, associate and analyst reqs",
+      "role_family": "Growth Ops",
+      "job_type": "Internship",
+      "posted": "16 Nov",
+      "posted_bucket": "Open roles",
+      "sponsorship": "not-stated",
+      "sponsorship_scope": "source does not state a refusal",
+      "sponsorship_evidence": "The source does not state that sponsorship is unavailable. Keep under the default eligibility rule, then verify the employer posting before applying.",
+      "h1b_approvals": null,
+      "h1b_window": "FY2022–2023",
+      "status": "closed",
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "f628ce34a6dbd8",
@@ -4641,7 +4767,7 @@
       "h1b_approvals": null,
       "h1b_window": "FY2022–2023",
       "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "814ea32e5640df",
@@ -4662,7 +4788,7 @@
       "h1b_approvals": null,
       "h1b_window": "FY2022–2023",
       "status": "closed",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "5d2e6963361686",
@@ -4683,7 +4809,7 @@
       "h1b_approvals": null,
       "h1b_window": "FY2022–2023",
       "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "68b514dce00457",
@@ -4704,7 +4830,28 @@
       "h1b_approvals": null,
       "h1b_window": "FY2022–2023",
       "status": "closed",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
+    },
+    {
+      "id": "d2d683f94da76e",
+      "company": "Zoetis",
+      "role": "Commercial Operations Business Analyst Intern",
+      "location": "Troy Hills, NJ",
+      "apply_url": "https://www.linkedin.com/jobs/view/commercial-operations-business-analyst-intern-at-zoetis-4490659226",
+      "source_name": "Summer 2027 Role Index",
+      "source_url": "https://github.com/NyXkim5/summer-2027-role-index",
+      "source_section": "Deep sweep auto-added, unvetted, wider net than the trackers",
+      "role_family": "Business Ops",
+      "job_type": "Internship",
+      "posted": "16 Nov",
+      "posted_bucket": "Open roles",
+      "sponsorship": "history",
+      "sponsorship_scope": "company-level USCIS history",
+      "sponsorship_evidence": "USCIS history shows 100 approved H-1B petitions for a confidently matched employer in FY2022–2023. This is company history, not a promise for this role; no explicit refusal appears in the source listing.",
+      "h1b_approvals": 100,
+      "h1b_window": "FY2022–2023",
+      "status": "open",
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "d6d19b917eb44c",
@@ -4717,7 +4864,7 @@
       "source_section": "Not specified",
       "role_family": "Product Ops",
       "job_type": "Internship",
-      "posted": "6d",
+      "posted": "8d",
       "posted_bucket": "Open roles",
       "sponsorship": "history",
       "sponsorship_scope": "company-level USCIS history",
@@ -4725,7 +4872,7 @@
       "h1b_approvals": 100,
       "h1b_window": "FY2022–2023",
       "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "d01917f375d506",
@@ -4746,7 +4893,7 @@
       "h1b_approvals": 280,
       "h1b_window": "FY2022–2023",
       "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "4574555406fc89",
@@ -4767,7 +4914,7 @@
       "h1b_approvals": 133,
       "h1b_window": "FY2022–2023",
       "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "d5c55fbb05088c",
@@ -4788,7 +4935,7 @@
       "h1b_approvals": null,
       "h1b_window": "FY2022–2023",
       "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "d6ca9db784dd82",
@@ -4809,7 +4956,7 @@
       "h1b_approvals": null,
       "h1b_window": "FY2022–2023",
       "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "97bf4c89acbf52",
@@ -4830,7 +4977,7 @@
       "h1b_approvals": null,
       "h1b_window": "FY2022–2023",
       "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "ecf3c220bd694a",
@@ -4851,7 +4998,7 @@
       "h1b_approvals": 44,
       "h1b_window": "FY2022–2023",
       "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "46185a5b22af90",
@@ -4872,7 +5019,7 @@
       "h1b_approvals": 28,
       "h1b_window": "FY2022–2023",
       "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "affd776e68bae8",
@@ -4893,7 +5040,7 @@
       "h1b_approvals": 308,
       "h1b_window": "FY2022–2023",
       "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "053d562cfcb3ff",
@@ -4914,7 +5061,7 @@
       "h1b_approvals": null,
       "h1b_window": "FY2022–2023",
       "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "cb8573578dd11c",
@@ -4935,7 +5082,7 @@
       "h1b_approvals": null,
       "h1b_window": "FY2022–2023",
       "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "35bde60fcb223e",
@@ -4956,7 +5103,7 @@
       "h1b_approvals": 66,
       "h1b_window": "FY2022–2023",
       "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "5107ec15235812",
@@ -4977,7 +5124,7 @@
       "h1b_approvals": 931,
       "h1b_window": "FY2022–2023",
       "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "76459439832caa",
@@ -4998,7 +5145,7 @@
       "h1b_approvals": 150,
       "h1b_window": "FY2022–2023",
       "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "0239a60c28585a",
@@ -5019,7 +5166,7 @@
       "h1b_approvals": null,
       "h1b_window": "FY2022–2023",
       "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "37a41f6f24a443",
@@ -5040,28 +5187,7 @@
       "h1b_approvals": 9275,
       "h1b_window": "FY2022–2023",
       "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
-    },
-    {
-      "id": "fcd39f483457b4",
-      "company": "PopStroke",
-      "role": "Associate Business Analyst(Entry Level)",
-      "location": "Jupiter, FL",
-      "apply_url": "https://zapply.jobs/l/d/rippling-popstroke-job-board-1924-2d809e59-f51d-4f5f-ac31-e3268675febc?s=gh-new-grad-jobs-2027",
-      "source_name": "New Grad Jobs 2027",
-      "source_url": "https://github.com/zapplyjobs/New-Grad-Jobs-2027",
-      "source_section": "Data, AI & Research",
-      "role_family": "Business Ops",
-      "job_type": "New Grad",
-      "posted": "Date unknown",
-      "posted_bucket": "Date unknown",
-      "sponsorship": "not-stated",
-      "sponsorship_scope": "not provided",
-      "sponsorship_evidence": "No sponsorship signal is provided by this source. Verify the employer posting before applying.",
-      "h1b_approvals": null,
-      "h1b_window": "FY2022–2023",
-      "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "22f7e68cf04832",
@@ -5082,7 +5208,7 @@
       "h1b_approvals": 186,
       "h1b_window": "FY2022–2023",
       "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "fda5c0c6ac24b1",
@@ -5103,28 +5229,7 @@
       "h1b_approvals": null,
       "h1b_window": "FY2022–2023",
       "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
-    },
-    {
-      "id": "83ba7918013735",
-      "company": "Solar Turbines (Caterpillar)",
-      "role": "Business Analyst Intern (2027)",
-      "location": "San Diego, CA",
-      "apply_url": "https://cat.wd5.myworkdayjobs.com/SolarTurbines/job/San-Diego-California/XMLNAME-2027-Business-Analyst-Intern_R0000381902",
-      "source_name": "Summer 2027 Role Index",
-      "source_url": "https://github.com/NyXkim5/summer-2027-role-index",
-      "source_section": "Deep sweep auto-added, unvetted, wider net than the trackers",
-      "role_family": "Business Ops",
-      "job_type": "Internship",
-      "posted": "Date unknown",
-      "posted_bucket": "Date unknown",
-      "sponsorship": "not-stated",
-      "sponsorship_scope": "source does not state a refusal",
-      "sponsorship_evidence": "The source does not state that sponsorship is unavailable. Keep under the default eligibility rule, then verify the employer posting before applying.",
-      "h1b_approvals": null,
-      "h1b_window": "FY2022–2023",
-      "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "d5ffb0910b6ed0",
@@ -5145,7 +5250,7 @@
       "h1b_approvals": null,
       "h1b_window": "FY2022–2023",
       "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "caf597a8b3690b",
@@ -5166,7 +5271,7 @@
       "h1b_approvals": null,
       "h1b_window": "FY2022–2023",
       "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "34c4c6d2d2129a",
@@ -5187,7 +5292,7 @@
       "h1b_approvals": null,
       "h1b_window": "FY2022–2023",
       "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "c14b7ad96de4fd",
@@ -5208,28 +5313,7 @@
       "h1b_approvals": null,
       "h1b_window": "FY2022–2023",
       "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
-    },
-    {
-      "id": "a2f569d54c8d0e",
-      "company": "Zipline",
-      "role": "Sales Operations Analyst Intern, Summer 2027",
-      "location": "South San Francisco",
-      "apply_url": "https://www.zipline.com/open-roles?gh_jid=7929801003",
-      "source_name": "Summer 2027 Role Index",
-      "source_url": "https://github.com/NyXkim5/summer-2027-role-index",
-      "source_section": "Business, strategy & operations new grad, associate and analyst reqs",
-      "role_family": "Growth Ops",
-      "job_type": "Internship",
-      "posted": "Date unknown",
-      "posted_bucket": "Date unknown",
-      "sponsorship": "not-stated",
-      "sponsorship_scope": "source does not state a refusal",
-      "sponsorship_evidence": "The source does not state that sponsorship is unavailable. Keep under the default eligibility rule, then verify the employer posting before applying.",
-      "h1b_approvals": null,
-      "h1b_window": "FY2022–2023",
-      "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     },
     {
       "id": "ecd505661f3039",
@@ -5250,7 +5334,7 @@
       "h1b_approvals": null,
       "h1b_window": "FY2022–2023",
       "status": "open",
-      "verified_at": "2026-11-15T21:03:13Z"
+      "verified_at": "2026-11-17T00:15:16Z"
     }
   ]
 }
