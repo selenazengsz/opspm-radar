@@ -1,6 +1,13 @@
 name: Refresh public job feed
 
 on:
+  push:
+    branches:
+      - main
+    paths:
+      - ".github/workflows/refresh-jobs.yml"
+      - "scripts/refresh_jobs.py"
+      - "scripts/test_refresh_jobs.py"
   schedule:
     - cron: "15 16 * * *"
   workflow_dispatch:
@@ -12,8 +19,8 @@ jobs:
   refresh:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
       - name: Refresh and validate feed
