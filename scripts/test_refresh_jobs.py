@@ -1,6 +1,6 @@
 import unittest
 
-from refresh_jobs import Job, canonical_apply_key, classify_family, classify_type, dedupe, enrich_h1b_history, is_relevant, parse_applyguy, parse_jobright_ba, parse_jobright_pm, parse_new_grad, parse_searchtern, parse_summer, stable_id
+from refresh_jobs import Job, canonical_apply_key, classify_family, classify_type, dedupe, enrich_h1b_history, is_relevant, parse_applyguy, parse_jobright_ba, parse_jobright_pm, parse_new_grad, parse_searchtern, parse_summer, searchtern_feed_url, stable_id
 
 
 class RefreshJobsTests(unittest.TestCase):
@@ -102,6 +102,23 @@ class RefreshJobsTests(unittest.TestCase):
         self.assertEqual(len(jobs), 1)
         self.assertEqual(jobs[0].job_type, "Internship")
         self.assertEqual(jobs[0].source_name, "SearchTern ATS Feed")
+
+    def test_searchtern_feed_url_comes_from_manifest(self):
+        manifest = """{
+          "published": {
+            "listings": {
+              "url": "https://github.com/example/releases/download/feed-latest/listings.json"
+            }
+          }
+        }"""
+        self.assertEqual(
+            searchtern_feed_url(manifest),
+            "https://github.com/example/releases/download/feed-latest/listings.json",
+        )
+
+    def test_searchtern_feed_url_rejects_missing_publication(self):
+        with self.assertRaisesRegex(ValueError, "published listings URL"):
+            searchtern_feed_url("{}")
 
     def test_dedupe_ignores_tracking_parameters_on_same_ats_url(self):
         first = Job("1", "Example", "Product Analyst Intern", "NY", "https://example.com/job/1?utm_source=a", "one", "https://one", "section", "Product", "Internship", "Today", "Fresh now", "not-stated", "not provided", "")

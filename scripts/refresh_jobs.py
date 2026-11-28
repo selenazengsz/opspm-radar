@@ -22,7 +22,7 @@ NEW_GRAD_URL = "https://raw.githubusercontent.com/zapplyjobs/New-Grad-Jobs-2027/
 APPLYGUY_URL = "https://raw.githubusercontent.com/ApplyGuy/2027-Internships/main/data/internships.json"
 JOBRIGHT_PM_URL = "https://raw.githubusercontent.com/jobright-ai/2026-Product-Management-New-Grad/master/README.md"
 JOBRIGHT_BA_URL = "https://raw.githubusercontent.com/jobright-ai/2026-Business-Analyst-New-Grad/master/README.md"
-SEARCHTERN_URL = "https://raw.githubusercontent.com/KSaifStack/SearchTern-Listings/main/pages/listings.json"
+SEARCHTERN_MANIFEST_URL = "https://raw.githubusercontent.com/KSaifStack/SearchTern-Listings/main/pages/feed-manifest.json"
 H1B_URL = "https://raw.githubusercontent.com/zshah101/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships/main/data/h1b.json"
 H1B_THRESHOLD = 10
 
@@ -504,6 +504,18 @@ def parse_searchtern(source: str) -> list[Job]:
     return jobs
 
 
+def searchtern_feed_url(manifest_source: str) -> str:
+    """Resolve SearchTern's current listings asset from its publication manifest."""
+    try:
+        manifest = json.loads(manifest_source)
+        url = manifest["published"]["listings"]["url"]
+    except (json.JSONDecodeError, KeyError, TypeError) as exc:
+        raise ValueError("SearchTern manifest does not contain a published listings URL") from exc
+    if not isinstance(url, str) or not url.startswith("https://"):
+        raise ValueError("SearchTern manifest contains an invalid listings URL")
+    return url
+
+
 def dedupe(jobs: Iterable[Job]) -> list[Job]:
     by_id: dict[str, Job] = {}
     by_apply_url: dict[str, str] = {}
@@ -569,7 +581,11 @@ def main() -> int:
         applyguy = args.applyguy_file.read_text(encoding="utf-8") if args.applyguy_file else fetch(APPLYGUY_URL)
         jobright_pm = args.jobright_pm_file.read_text(encoding="utf-8") if args.jobright_pm_file else fetch(JOBRIGHT_PM_URL)
         jobright_ba = args.jobright_ba_file.read_text(encoding="utf-8") if args.jobright_ba_file else fetch(JOBRIGHT_BA_URL)
-        searchtern = args.searchtern_file.read_text(encoding="utf-8") if args.searchtern_file else fetch(SEARCHTERN_URL)
+        searchtern = (
+            args.searchtern_file.read_text(encoding="utf-8")
+            if args.searchtern_file
+            else fetch(searchtern_feed_url(fetch(SEARCHTERN_MANIFEST_URL)))
+        )
         h1b_index = json.loads(args.h1b_file.read_text(encoding="utf-8")) if args.h1b_file else json.loads(fetch(H1B_URL))
     except Exception as exc:
         print(f"source fetch failed: {exc}", file=sys.stderr)
